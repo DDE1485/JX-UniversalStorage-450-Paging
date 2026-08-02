@@ -1,0 +1,38 @@
+﻿Hello,
+
+Thank you for your patience.
+
+I have published the complete source-code repository for the reviewed mod:
+
+Repository:
+https://github.com/REPLACE_WITH_YOUR_USERNAME/JX-UniversalStorage-450-Paging
+
+The repository contains:
+
+- The complete C# source code distributed with the v0.8.3 mod
+- A Visual Studio/MSBuild project
+- Detailed build and packaging instructions
+- The XML configuration, localization files and original category icons
+- The CMD and PowerShell installer scripts
+- A security-review document describing all runtime and installer behavior
+- The exact v0.8.3 release archives and SHA-256 checksums
+
+Build instructions:
+https://github.com/REPLACE_WITH_YOUR_USERNAME/JX-UniversalStorage-450-Paging/blob/main/BUILDING.md
+
+Security review:
+https://github.com/REPLACE_WITH_YOUR_USERNAME/JX-UniversalStorage-450-Paging/blob/main/docs/SECURITY_REVIEW.md
+
+The repository does not redistribute copyrighted 7 Days to Die, Unity or Harmony assemblies. The build instructions explain how reviewers can reference those assemblies from their own local installation.
+
+Version note: the complete package is v0.8.3. The included runtime DLL still identifies its unchanged paging core as v0.7.7 because package revisions v0.7.8 through v0.8.3 only changed installer behavior, icons, cache refresh and package data. This is documented in the repository.
+
+Released DLL SHA-256:
+A5DBCAA53AA1BFAA79B84DCFE468448A9B2079C848709898F0ED8581FD13FDCD
+
+Please let me know if any additional information is required.
+
+Thank you for your assistance.
+
+Best regards,
+Buddha743

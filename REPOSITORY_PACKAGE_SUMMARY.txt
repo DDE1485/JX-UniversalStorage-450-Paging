@@ -1,0 +1,9 @@
+﻿JX Universal Storage 450 Paging v0.8.3 GitHub-ready repository
+================================================================
+Source lines: 7669
+Released DLL SHA-256: A5DBCAA53AA1BFAA79B84DCFE468448A9B2079C848709898F0ED8581FD13FDCD
+Source SHA-256: 55F3697B14E6B366DC50EC280F69E764B8CDDD976090B70786E9681773C4160C
+Nexus release ZIP SHA-256: 2F25E63C8AEB648F72CED49EA90D9C1F1D3669A77E7E4CBE18392A4DDDE22B3F
+Cache-refresh installer ZIP SHA-256: D6B66136C13BCD41122E03550871E11FCCA1A8C95FC77A1E90FC0C7F97FD66C7
+
+Upload the extracted repository contents, not only this ZIP, so Nexus reviewers can browse the source online.

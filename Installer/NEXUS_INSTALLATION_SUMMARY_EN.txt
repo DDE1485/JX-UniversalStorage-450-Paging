@@ -1,0 +1,15 @@
+﻿NEXUS INSTALLATION SUMMARY
+
+Extract the complete ZIP, fully close 7 Days to Die, and double-click:
+INSTALL_JX_UniversalStorage.cmd
+
+No manual copying or XML editing is required.
+
+Requirements:
+- Windows 10/11
+- Steam PC version
+- Tested on V3.0.1(b4)
+- EAC disabled because the MOD contains a DLL
+
+The full four-language installation guide is included in:
+README_INSTALL_ZH_JA_KO_EN.txt

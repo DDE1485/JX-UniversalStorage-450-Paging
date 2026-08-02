@@ -1,0 +1,5 @@
+﻿JX Universal Storage 450 Paging v0.8.3
+Nine icons enlarged 25 percent around center.
+All PNG filenames and CustomIcon values use new jxV083XL names.
+This forces a new 7 Days to Die icon atlas.
+No gameplay, DLL, storage, paging, recipe or save-format changes.

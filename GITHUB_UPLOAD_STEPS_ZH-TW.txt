@@ -1,0 +1,38 @@
+﻿JX Universal Storage v0.8.3：GitHub 上傳步驟
+============================================================
+
+重要：Nexus 要的是「可在網頁上直接瀏覽的原始碼」。
+不要只把本 ZIP 當成一個檔案上傳；請先解壓縮，再把裡面的全部資料夾與檔案上傳。
+
+建議儲存庫名稱：
+JX-UniversalStorage-450-Paging
+
+方式一：GitHub 網頁
+1. 登入 https://github.com/
+2. 按右上角「+」→ New repository。
+3. Repository name 填：JX-UniversalStorage-450-Paging
+4. 選 Public。
+5. 不要勾選自動新增 README、.gitignore 或 License，本資料夾已經有。
+6. 建立後按 uploading an existing file。
+7. 將本資料夾解壓縮後的全部內容拖入上傳。
+8. Commit message 填：Publish v0.8.3 source for Nexus security review
+9. 按 Commit changes。
+10. 確認網頁可以直接打開：
+   Source/JXUniversalStoragePaging/JXUniversalStoragePaging.cs
+   BUILDING.md
+   docs/SECURITY_REVIEW.md
+
+方式二：Git 指令
+在解壓縮後的資料夾內執行：
+
+git init
+git add .
+git commit -m "Publish v0.8.3 source for Nexus security review"
+git branch -M main
+git remote add origin https://github.com/你的GitHub帳號/JX-UniversalStorage-450-Paging.git
+git push -u origin main
+
+公開網址會是：
+https://github.com/你的GitHub帳號/JX-UniversalStorage-450-Paging
+
+網址確認可公開瀏覽後，再把「NEXUS_REPLY_AFTER_UPLOAD.txt」中的網址替換並寄出。

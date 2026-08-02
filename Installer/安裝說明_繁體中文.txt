@@ -1,0 +1,56 @@
+﻿JX Universal Storage 450 Paging v0.8.3
+Nexus 完整安裝系統
+============================================
+
+這一包不是單獨圖示包。
+
+PAYLOAD 裡已經包含完整 MOD：
+- Config
+- ModInfo.xml
+- JXUniversalStoragePaging.dll
+- UIAtlases\ItemIconAtlas
+- 九張分類 PNG 圖示
+
+安裝方式：
+1. 完整關閉 7 Days to Die。
+2. 完整解壓縮本 ZIP。
+3. 雙擊 INSTALL_JX_UniversalStorage.cmd。
+4. 安裝程式優先尋找「目前已經存在 JX MOD 的 Steam 遊戲位置」。
+5. 它會刪除同名舊版，複製完整 MOD，而不是只複製 Config。
+6. 安裝後會自動驗證九張 PNG、blocks.xml 與 v0.8.3。
+7. 成功後會直接開啟實際安裝資料夾。
+
+你應該看到：
+
+JX_UniversalStorage_450_Paging
+├─ Config
+├─ UIAtlases
+│  └─ ItemIconAtlas
+│     ├─ jxV083XLCabinets.png
+│     ├─ jxV083XLShelves.png
+│     ├─ jxV083XLCrates.png
+│     ├─ jxV083XLSafes.png
+│     ├─ jxV083XLIndustrial.png
+│     ├─ jxV083XLCooling.png
+│     ├─ jxV083XLWasteLaundry.png
+│     ├─ jxV083XLSupplies.png
+│     └─ jxV083XLOtherFurniture.png
+├─ JXUniversalStoragePaging.dll
+└─ ModInfo.xml
+
+注意：
+- Config 和 UIAtlases 必須位於同一層。
+- 安裝程式會移除 AppData 中的同名重複 MOD，避免覆蓋。
+- 這包可以直接作為 Nexus 的完整安裝下載檔。
+
+
+本版調整：九張分類圖示在 160x160 畫布內放大，辨識度更高。
+
+
+本版調整：九張分類圖示再次放大，主體幾乎碰到 160x160 邊界，但不超框。
+
+
+v0.8.3 快取強制更新：
+- 九張圖示以畫面中心放大 25%。
+- PNG 與 CustomIcon 全部改成全新的 jxV083XL 名稱。
+- 舊圖示檔已移除，遊戲不能再沿用原本 Atlas 名稱。

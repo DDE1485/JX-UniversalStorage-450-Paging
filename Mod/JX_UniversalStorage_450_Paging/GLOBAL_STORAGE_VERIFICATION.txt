@@ -1,0 +1,19 @@
+﻿JX Universal Storage v0.7.7 source, multilingual, icon and shape-recovery verification
+Generated: 2026-08-01 15:55:47
+Official blocks.xml: J:\SteamLibrary\steamapps\common\7 Days To Die\Data\Config\blocks.xml
+Source manifest: C:\Users\祥老爺\Desktop\遊戲特區\7 Days to Die\v3.0.1mod\巨量化儲存箱空間\下載 v0.7.7－拆除後保留形狀選單 JX_UniversalStorage_450_Paging_V3.0.1_Beta_v0.7.7_RecoveredItemsKeepShapeMenu\JX_UniversalStorage_450_Paging\GLOBAL_STORAGE_SOURCES.txt
+Expected SHA-256: 94cb9b498f25f130472a684dce0888b1f87ffa2792c1430550e29382ea9e4125
+Actual SHA-256: 94cb9b498f25f130472a684dce0888b1f87ffa2792c1430550e29382ea9e4125
+Status: EXACT MATCH
+Validated source blocks: 520
+Generated global visual variants: 511
+Explicit multilingual rows: 511
+Exact official name rows: 509
+Inherited official name rows: 0
+Readable fallback rows: 2
+Languages: English / Japanese / Korean / Simplified Chinese / Traditional Chinese
+Category selector recipes: 9
+Backend: JXPlayerStorage450 = 10,45
+Visible page: 10x9 = 90
+Pages: 5
+Total slots: 450

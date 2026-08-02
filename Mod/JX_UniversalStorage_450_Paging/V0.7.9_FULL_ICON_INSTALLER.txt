@@ -1,0 +1,14 @@
+﻿JX Universal Storage 450 Paging v0.7.9
+Full Nexus installer build.
+
+This complete MOD folder contains:
+- Config
+- ModInfo.xml
+- JXUniversalStoragePaging.dll
+- UIAtlases\ItemIconAtlas
+- Nine integrated 160x160 category PNG icons
+
+Installer target selection:
+1. Prefer the existing working Steam game MOD location.
+2. Remove an AppData duplicate with the same MOD name.
+3. Replace the complete MOD folder, not only Config.

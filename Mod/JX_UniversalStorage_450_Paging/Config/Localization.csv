@@ -1,0 +1,21 @@
+Key,File,Type,UsedInMainMenu,NoTranslate,english,Context / Alternate Text,german,latam,french,italian,japanese,koreana,polish,brazilian,russian,turkish,schinese,tchinese
+JXLocalizationGeneratedAtInstall,blocks,Block,false,false,Localization generated during installation,,,,,,インストール時に言語ファイルを生成します,설치 중 언어 파일 생성,,,,,安装时生成语言文件,安裝時產生語言檔案
+
+JXMetalCabinetPlayer,blocks,Block,false,false,Metal Storage Cabinet,,,,,,金属収納キャビネット,금속 보관 캐비닛,,,,,金属储物柜,金屬儲物櫃
+
+JXMetalCabinetPlayerDesc,blocks,Block,false,false,Craftable 450-slot player storage with five virtual pages,,,,,,製作可能な450スロットのプレイヤー収納 全5ページ,제작 가능한 450칸 플레이어 보관함 총 5페이지,,,,,可制造的450格玩家储存设备 共5页,可製造的450格玩家儲存設備 共5頁
+
+
+
+JXGreenLowCabinetPlayer,blocks,Block,false,false,Green Footlocker,,,,,,緑色フットロッカー,녹색 풋로커,,,,,绿色军用储物箱,綠色軍用儲物箱
+JXGreenLowCabinetPlayerDesc,blocks,Block,false,false,Craftable 450-slot player storage with five pages,,,,,,製作可能な450スロット収納 全5ページ,제작 가능한 450칸 보관함 총 5페이지,,,,,可制造的450格玩家储存设备 共5页,可製造的450格玩家儲存設備 共5頁
+JXGlobalStorage_Cabinets,blocks,Block,false,false,Cabinets and Lockers,,,,,,キャビネット・ロッカー,캐비닛 및 사물함,,,,,橱柜与储物柜,櫥櫃與置物櫃
+JXGlobalStorage_ShelvesDisplays,blocks,Block,false,false,Shelves and Displays,,,,,,棚・陳列台,선반 및 진열대,,,,,货架与展示架,貨架與展示架
+JXGlobalStorage_CratesBoxes,blocks,Block,false,false,Crates, Boxes and Chests,,,,,,木箱・箱・チェスト,상자 및 궤짝,,,,,箱子与储物箱,箱子與儲物箱
+JXGlobalStorage_Safes,blocks,Block,false,false,Safes,,,,,,金庫,금고,,,,,保险柜,保險櫃
+JXGlobalStorage_ToolsIndustrial,blocks,Block,false,false,Toolboxes and Industrial Containers,,,,,,工具箱・工業用容器,공구함 및 산업용 용기,,,,,工具箱与工业容器,工具箱與工業容器
+JXGlobalStorage_ColdStorage,blocks,Block,false,false,Refrigerated Storage,,,,,,冷蔵・冷凍収納,냉장 및 냉동 보관,,,,,冷藏与冷冻储物,冷藏與冷凍儲物
+JXGlobalStorage_TrashLaundry,blocks,Block,false,false,Bins, Baskets and Laundry,,,,,,ゴミ箱・かご・ランドリー,쓰레기통, 바구니 및 세탁물,,,,,垃圾桶、篮筐与洗衣容器,垃圾桶、籃筐與洗衣容器
+JXGlobalStorage_BagsPiles,blocks,Block,false,false,Bags, Piles, Nests and Tents,,,,,,バッグ・物資山・巣・テント,가방, 물자 더미, 둥지 및 텐트,,,,,袋子、物资堆、鸟巢与帐篷,袋子、物資堆、鳥巢與帳篷
+JXGlobalStorage_FurnitureOther,blocks,Block,false,false,Other Searchable Furniture,,,,,,その他の探索可能家具,기타 수색 가능한 가구,,,,,其他可搜索家具,其他可搜索家具
+JXGlobalStorageDesc,blocks,Block,false,false,Craftable official storage furniture. Use the variant menu to choose an appearance. Five pages, 450 slots.,,,,,,製作可能な公式収納家具。バリエーションメニューで外観を選択。全5ページ、450スロット。,제작 가능한 공식 보관 가구입니다. 변형 메뉴에서 외형을 선택하세요. 5페이지, 450칸.,,,,,可制造的官方储物家具；通过变体菜单选择外观。共5页、450格。,可製造的官方儲物家具；透過變體選單選擇外觀。共5頁、450格。

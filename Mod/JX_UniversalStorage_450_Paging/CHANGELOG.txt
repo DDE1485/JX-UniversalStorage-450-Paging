@@ -1,0 +1,266 @@
+﻿JX Universal Storage v0.7.8 Category Icon Hotfix - 2026-08-01
+================================================================
+- Fixed the installer target to use %APPDATA%\7DaysToDie\Mods.
+- Removes duplicate legacy copies from the Steam game Mods folder.
+- Includes nine original 160x160 transparent category icons.
+- No paging, capacity, DLL logic, recipe, save format or shape-recovery changes.
+
+JX Universal Storage v0.7.7 Nexus Icon Edition - 2026-08-01
+================================================================
+- Added nine original 160x160 transparent category icons.
+- Integrated each icon directly into the correct category block CustomIcon.
+- No DLL logic, storage data, page count, save format, recipe, capacity or shape-recovery behavior was changed.
+- Safe replacement for the existing v0.7.7 installation after fully closing the game.
+
+v0.7.7 Beta
+- Implemented reusable shape selection for all 511 generated JXGS_ storage variants.
+- Dismantling, destruction, falling recovery or pickup continues to return the exact original appearance item.
+- Every recovered JXGS_ item now has ItemTypeIcon=all_blocks, SelectAlternates=true and the full PlaceAltBlockValue list for its original category.
+- Recovered items can be placed again unchanged or switched to another appearance within the same category.
+- No conversion to base materials and no forced conversion to a generic category-selector item.
+- Added GLOBAL_STORAGE_SHAPE_RECOVERY_形狀回收驗證.txt.
+- Retains v0.7.6 icon resolution, 511 multilingual names, five-page paging, 450-slot backend and organizer safety.
+
+v0.7.6 Beta
+- Rebuilt icon assignment for all 511 generated JXGS_ storage variants.
+- Uses only CustomIcon resources already referenced by the official blocks.xml.
+- Resolution priority: exact official icon reference, inherited CustomIcon, same-model icon, same-family icon, category fallback.
+- Guarantees every generated storage variant receives a proven nonblank icon reference.
+- Fixed legacy JXGreenLowCabinetPlayer to use the official cntFootlockerClosedWhite icon.
+- Added GLOBAL_STORAGE_ICON_AUDIT_圖示解析.txt with all 511 source-to-icon mappings.
+- Icon strategy totals: exact=124, inherited=282, same-model=6, same-family=52, fallback=47.
+- Retains all multilingual, PowerShell 5.1, manifest path, 450-slot, five-page and organizer-safety fixes.
+
+v0.7.5 Beta
+- Fixed GLOBAL_STORAGE_SOURCES.txt resolution during installation.
+- Verification now reads the 511-source manifest from $PSScriptRoot instead of the target Mod directory.
+- Installer copies source/include/exclude manifests and documentation into the installed mod before validation.
+- Retains all v0.7.4 Windows PowerShell 5.1 fixes and all 511 multilingual localization rows.
+
+v0.7.4 Beta
+- Fixed Windows PowerShell 5.1 parser failures in Normalize-LocalizationCell.
+- Replaced newline member-method chaining with explicit intermediate string assignments.
+- Preserves all 511 explicit multilingual rows and the install-time official Localization inheritance lookup.
+- Retains the v0.7.1 trailing-array-comma fix, 450-slot backend, five-page pager, official organizer and backpack scope separation.
+
+v0.7.3 Beta
+- Added explicit multilingual names for all 511 generated JXGS_ storage variants.
+- Installer reads the game's official Localization.txt/Localization.csv and generates GlobalStorageLocalization.tsv.
+- Every generated key receives English, Japanese, Korean, Simplified Chinese and Traditional Chinese fields.
+- Localization lookup follows each block's official LocalizationKey and Extends inheritance chain.
+- Runtime DLL loads the 511-entry table and prefers it over official-key alias fallback.
+- Readable fallback labels prevent JXGS_cnt... internal IDs.
+- Installer validates exactly 511 data rows plus one header row.
+- Retains all v0.7.2 paging, organizer, exclusion, source-verification and parser fixes.
+
+v0.7.2 Beta
+- Fixed generated JXGS_ visual names appearing as raw internal IDs in the shape/variant menu.
+- Runtime localization now strips the JXGS_ prefix and redirects the lookup to the corresponding official block localization key.
+- All 511 generated variants therefore reuse the game's official localized names, including Traditional Chinese.
+- The same package automatically follows English, Japanese, Korean, Simplified Chinese and Traditional Chinese game-language settings.
+- No manually duplicated 511-entry translation table is required.
+- Retains the v0.7.1 PowerShell installer parser fix and all storage/paging safety behavior.
+
+v0.7.1 Beta
+- Fixed a Windows PowerShell parser error in Verify_GlobalStorage_Sources.ps1.
+- Removed the trailing comma after the final $RequiredSources array item.
+- Added package validation that rejects comma-before-closing-parenthesis syntax in every PS1 file.
+- Retains all v0.7.0 generated official storage visuals, category selectors, exclusions, 450-slot backend and organizer fixes.
+
+v0.7.0 Beta
+- Rebuilt the project as Global Craftable Official Storage.
+- Parsed the user's exact V3.0.1(b4) blocks.xml and generated 511 unique searchable official visual variants.
+- Original world loot containers remain untouched; all generated blocks are separate player-storage variants.
+- Added 9 category selector blocks using the game's official alternate-block selection system.
+- Every generated variant uses JXPlayerStorage450: 10x45 physical slots, five pages, 90 visible slots per page.
+- Preserved the official organizer, exact CombineAndSortStacks behavior, backpack organizer scope fix and item-count validation.
+- Explicitly excluded vehicle wrecks, toilets, urinals, sinks, water coolers, coffee machines, beverage machines, toaster ovens, microwaves, janitor carts, beds and cooking appliances.
+- Preserved legacy v0.6.x block IDs for save compatibility.
+- Corrected JXGreenLowCabinetPlayer identity to Green Footlocker / 綠色軍用儲物箱.
+- Added install-time verification for every referenced official source and regenerated JXPlayerStorage450 from the user's official loot.xml.
+- Installation aborts safely when a required official source is missing, preventing missing-model blocks.
+
+v0.6.2 Beta
+- Integrated wood storage box and iron storage box permanently into the single JX_UniversalStorage_450_Paging package.
+- Added craftable JXMetalCabinetPlayer and JXGreenLowCabinetPlayer.
+- Added installer-time official source detection for metal cabinet and green low cabinet families.
+- New cabinet variants are full clones of detected official source blocks, preserving official model, material, collision and placement behavior.
+- Both new cabinet variants use JXPlayerStorage450 at 10x45 physical slots.
+- Added English Japanese Korean Simplified Chinese and Traditional Chinese names for both new cabinets.
+- Installer removes known legacy standalone wood, iron and wood/iron paging folders.
+- Retains official organizer scope fix: JX storage sorts 450 slots while the player backpack organizer remains native.
+- Retains multilingual names, stainless refrigerator icon/drag fix, exact page mapping and item-count protection.
+
+v0.6.1 Beta
+- Fixed the player backpack organizer being swallowed while a JX storage container was open.
+- Added controller-owner scope detection for XUiC_ContainerStandardControls.Sort.
+- Only organizer instances associated with the active XUiC_LootContainer are redirected to the 450-slot sorter.
+- Organizer instances associated with XUiC_BagContainer or PlayerInventory execute the untouched native game method.
+- Unknown organizer ownership now defaults to native execution rather than suppression.
+- Retains exact official CombineAndSortStacks for JX storage, multilingual names, 450 slots and the stainless refrigerator fixes.
+
+v0.6.0 Beta
+- Replaced SortStacks plus approximate custom merging with the game's exact StackSortUtil.CombineAndSortStacks method.
+- Runs the official algorithm on the complete 450-slot array from startIndex 0.
+- Identical stackable materials now consolidate to ItemClass.Stacknumber.Value before sorting.
+- Automatically follows stack limits changed by ZZZZ_StackSizer.
+- Uses the game's official group and localized-name ordering.
+- Retains complete content and quantity validation before and after backend writing.
+- Retains official-organizer-only UI, exact page mapping, multilingual names and the stainless refrigerator icon/drag fix.
+
+v0.5.9 Beta
+- Applies the organizer policy globally to every JX paged storage category.
+- Removes the custom 全整 / 整理全部5頁 UI and localization remnants from all supported storage containers.
+- Keeps only the official XUiC_ContainerStandardControls.Sort button.
+- The official button sorts and consolidates the complete 450-slot backend from pages 1 through 5.
+- Player bag organizer remains untouched.
+- Retains v0.5.8 quantity validation, runtime stack limits and safe direct backend writes.
+- Retains the stainless refrigerator icon and mouse-drag fix.
+
+v0.5.8 Beta
+- Restored organizer-style consolidation of identical partial stacks.
+- Keeps native StackSortUtil for official ordering.
+- Added a protected runtime merge pass across all 450 slots.
+- Reads each item's current runtime stack limit through ItemStack ItemValue and ItemClass members.
+- Supports stack limits modified by StackSizer.
+- Merges only normalized-identical stacks so quality durability modifications and metadata remain protected.
+- Retains pre-write and post-write complete item-content validation.
+- Retains direct itemsArr backend writes and exact page-slot mapping.
+- Keeps the v0.5.7 stainless refrigerator icon and mouse-drag fix unchanged.
+
+v0.5.7 Beta
+- Targeted only JXStainlessFridgePlayer.
+- Replaced its generic Extends wrapper with a full clone of the exact official stainless player refrigerator block detected during installation.
+- Preserves official item drag, placement, held-item, model, material and rotation behavior.
+- Uses the official non-player stainless refrigerator as CustomIcon source when available.
+- Keeps JXPlayerStorage450 as its physical 450-slot backend.
+- Adds exact stainless behavior/icon source reporting to FIRST_PHASE_DETECTION.txt.
+- Other seven storage devices and all paging/sorting behavior are unchanged.
+
+v0.5.6 Beta
+- Removed custom 全整 / 整理全部5頁 button.
+- Uses only official XUiC_ContainerStandardControls.Sort organizer.
+- Player bag organizer is no longer patched.
+- Locks capacity to 90 visible slots x 5 pages = 450 total.
+- Adds dedicated JXPlayerStorage450 physical 10x45 backend for appliance variants.
+- Retains exact page mapping and quantity-preserving sort validation.
+
+v0.5.5 Beta
+- Identified the real V3.0.1(b4) container edit callback: XUiC_LootContainer.HandleLootSlotChangedEvent(Int32 ItemStack).
+- Added a runtime Harmony patch for the exact loot slot callback.
+- Converts visible local slots 0-89 into page-global slots 0-449.
+- Page 2 local slot 0 now writes global slot 90 instead of backend slot 0.
+- Page 3 starts at 180 page 4 at 270 and page 5 at 360.
+- Suppresses the exact loot callback during virtual page rendering.
+- Replaced the old base HandleSlotChangedEvent backend path with the same direct global-slot writer.
+- Deduplicates duplicate loot/base callbacks in the same Unity frame.
+- Prevents delayed visible-page notifications from overwriting the complete backend after sorting.
+- Sort logs now report the page where the organizer was clicked before returning to page 1.
+- Renamed the ambiguous 全整 button to the localized explicit label 整理全部5頁 / Sort All 5 Pages.
+- Increased the sort button width to use the available header space.
+- Retained runtime multilingual localization native memory-only sorting direct itemsArr writes and snapshot protection.
+
+v0.5.4 Beta
+- Added a Harmony runtime localization fallback that intercepts the game's Localization string lookups for this mod's custom keys.
+- Runtime localization supports English Japanese Korean Simplified Chinese and Traditional Chinese.
+- Localization no longer depends on the mod being included in the Localization.csv scan.
+- Added root Localization.txt and Config/Localization.csv compatibility copies.
+- Re-enabled the game's native StackSortUtil on a cloned in-memory 450-slot array.
+- Native sorting can now merge identical stacks as the standard organizer does.
+- Added total-quantity and per-item-content fingerprint validation before and after every sort write.
+- Occupied slot count is allowed to decrease only through legitimate stack merging.
+- Retains direct TEFeatureStorage.itemsArr writes and never gives StackSortUtil direct backend access.
+- Removed XUiC_ItemStack.ForceRefreshItemStack from virtual-page painting.
+- Sets local SlotNumber before visible ItemStack assignment.
+- Prevents the logged HandleLootSlotChangedEvent null callback from clearing the backend.
+- Retains all v0.3.4 render isolation and 450-slot snapshot protection.
+
+v0.5.3 Beta
+- Moved the active multilingual file to <ModFolder>/Localization.csv as required by V3.0.1(b4).
+- Writes Localization.csv as UTF-8 without BOM.
+- Keeps Config/Localization.txt only as a compatibility copy.
+- Corrected the Traditional Chinese name to 小飲料冰櫃.
+- Added an explicit Harmony prefix for XUiC_ContainerStandardControls.Sort.
+- The native container organizer is now suppressed on all five pages.
+- Added XUiC_ContainerStandardControls.Sort to runtime diagnostics.
+- Updated sort-instance recognition for the container standard controls object.
+- Prevents the 451 UpdateSlot notification burst caused by the real native container organizer.
+
+v0.5.2 Beta
+- Fixed localization loading by generating an unquoted game-compatible CSV header and rows.
+- Added English Japanese Korean Simplified Chinese and Traditional Chinese names and descriptions.
+- Added explicit LocalizationKey to custom player-storage blocks.
+- Installed the previously omitted JXStorageSortRuntimePatch at startup.
+- Intercepts SortPressed SortButton_OnPress BtnSort_OnPress and btnSort_OnPress.
+- Keeps the native organizer available on pages 1 through 5.
+- Both native organizer and 全整 now use the same 450-slot safe sorter.
+- Removed CommitVisiblePage from the global sort path.
+- Replaced every normal backend write with direct itemsArr field replacement.
+- Removed all SetSlots SetItem and per-slot backend write fallbacks.
+- Changed playerWoodWritableStorage and playerIronWritableStorage physical size to 10x45 for save-format consistency.
+- UI remains 10x9 visible slots with five virtual pages.
+- Prefers ItemStack property assignment over ForceSetItemStack during page rendering.
+- Removed speculative lootcontainer XPath entries and their startup warnings.
+
+v0.5.1 Beta
+- Added fixed Traditional Chinese names for all eight first-phase craftable storage devices.
+- Localization is generated at install time using the exact official output block keys detected on the player's installation.
+- Removed the active use of native StackSortUtil for 450-slot storage.
+- Removed SetSlots/SetItem sort writes that produced 451 tile notifications and could collapse occupied stacks to zero.
+- Added managed clone-only sorting without stack merging or count modification.
+- Added direct TEFeatureStorage.itemsArr backend replacement.
+- Added occupied-count verification after every sort.
+- Added automatic restoration of the complete pre-sort 450-slot snapshot if verification fails.
+- If a safe direct backend field is unavailable, sorting is cancelled without changing storage.
+- Both the native organize button and the explicit 全整 button use the same safe sort path.
+- Retains v0.3.4 render isolation and virtual-page snapshot protection.
+
+v0.5.0 Beta
+- Defines the fixed first-phase set of eight storage devices.
+- Adds workbench recipes for official wood and iron writable crates.
+- Adds installer-generated player versions for steel storage, large glass freezer, small drink cooler, retro refrigerator and ice machine.
+- Uses the official stainless-fridge player block when available; otherwise generates a player version from the official scene block.
+- Adds installer-time detection against the player's own Data/Config/blocks.xml.
+- Never emits an Extends reference for a block that does not exist.
+- Missing individual sources are skipped and reported rather than breaking startup.
+- All generated variants use official models, materials, collision and icons.
+- Adds FIRST_PHASE_DETECTION.txt with exact detected official block names.
+- Retains the proven v0.3.4 render isolation, snapshot restoration, sorting anti-freeze and full-storage sorting core.
+
+v0.4.3 Beta
+- Added a workbench recipe for the official cntFridgeStainlessSteel_Player refrigerator.
+- Added JXCommercialFreezerPlayer, a craftable player-storage variant of the official cntFreezerBeveragesMiddleFullClosed commercial freezer.
+- The custom freezer uses only official model, icon, material, collision and multiblock assets.
+- Replaced the POI Shamway loot backend with playerIronWritableStorage.
+- Added Traditional Chinese, Simplified Chinese and English localization for the craftable freezer.
+- Added 15-second land-claim pickup support to both crafted appliances.
+- Both crafted appliances inherit the existing 450-slot, five-page, render-isolated paging core.
+
+v0.4.2 Beta
+- Added Refrigerator/Fridge/Freezer/Refrigerated/ColdCase/ChillerCase size patches.
+- Added commercial freezer and refrigerated display candidate names.
+- Added Chinese title markers for 冰箱, 冷凍櫃, 冷藏櫃 and 冷藏展示櫃.
+- Retains render isolation, 450-slot snapshot restoration, sort anti-freeze and full-storage sorting.
+
+v0.4.1 Beta
+- Fixed the green short storage cabinet remaining at its native 3x2/6-slot layout.
+- Expanded runtime recognition from MetalCabinet/MetalLocker to all Cabinet, Cupboard and Locker markers.
+- Added localized cabinet title recognition for 儲物櫃, 置物櫃, 櫥櫃 and 矮櫃.
+- Added generic XPath size patches for Cabinet/cabinet, Cupboard/cupboard and Locker/locker loot-container names.
+- Added likely exact player-storage container candidates for green and short cabinet variants.
+- Retains the proven v0.3.4 render isolation, 450-slot snapshot restoration, sort anti-freeze and full-storage sorting.
+
+v0.4.0 Beta
+- Renamed the unified runtime to JXUniversalStorage.
+- Retains the proven v0.3.4 render-isolation and 450-slot snapshot protection core.
+- Adds steel storage box recognition.
+- Adds refrigerator/fridge recognition.
+- Adds gun-safe/weapon-safe recognition.
+- Adds cooler/ice-chest/cold-storage recognition.
+- Adds metal-cabinet/metal-locker recognition.
+- Keeps wood and iron writable storage support.
+- Uses one DLL, one Harmony state and one five-page TabSelector for all seven types.
+- Does not add or replace any item, model or icon.
+- Adds exact canonical loot-container candidates and runtime block-marker discovery.
+- Installer removes every earlier separate or unified storage paging folder.
+

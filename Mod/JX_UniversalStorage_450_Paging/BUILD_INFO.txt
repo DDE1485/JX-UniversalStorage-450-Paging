@@ -1,0 +1,13 @@
+﻿Build target: J:\SteamLibrary\steamapps\common\7 Days To Die
+Built: 2026-08-01 15:55:47
+DLL SHA-256: A5DBCAA53AA1BFAA79B84DCFE468448A9B2079C848709898F0ED8581FD13FDCD
+Version: 0.7.7-Beta
+Global craftable official storage visuals: 511 generated appearances plus legacy blocks
+Runtime target detection: official loot-container and block-name markers
+UI pipeline: windowLooting / XUiC_LootContainer
+Visible layout: 10 columns x 9 rows
+Visible slots per page: 90
+Page count: 5
+Backend slots: 450
+Assembly-CSharp expected SHA-256: 323981a7cf9b54c22452bd94eb90a128b5d91e311409d9ef04fe6edbaff5d4c4
+Assembly-CSharp actual SHA-256: 323981a7cf9b54c22452bd94eb90a128b5d91e311409d9ef04fe6edbaff5d4c4

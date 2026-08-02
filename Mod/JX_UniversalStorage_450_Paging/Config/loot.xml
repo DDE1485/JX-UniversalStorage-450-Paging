@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configs>
+  <remove xpath="/lootcontainers/lootcontainer[@name='JXPlayerStorage450']" />
+  <append xpath="/lootcontainers">
+    <lootcontainer name="JXPlayerStorage450" count="0" size="10,45" sound_open="UseActions/crate_wood_open" sound_close="UseActions/crate_wood_close" loot_quality_template="qualBaseTemplate"><item name="cobweb" count="0" /></lootcontainer>
+  </append>
+  <set xpath="/lootcontainers/lootcontainer[@name='playerWoodWritableStorage']/@size">10,45</set>
+  <set xpath="/lootcontainers/lootcontainer[@name='playerIronWritableStorage']/@size">10,45</set>
+</configs>

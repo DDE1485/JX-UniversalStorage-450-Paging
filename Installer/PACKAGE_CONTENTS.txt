@@ -1,0 +1,15 @@
+﻿JX Universal Storage v0.8.3 Full Installer Manifest
+
+Complete payload folder:
+PAYLOAD\JX_UniversalStorage_450_Paging
+
+Integrated category icons:
+- jxV083XLCabinets.png (34097 bytes)
+- jxV083XLShelves.png (39959 bytes)
+- jxV083XLCrates.png (33882 bytes)
+- jxV083XLSafes.png (48418 bytes)
+- jxV083XLIndustrial.png (41012 bytes)
+- jxV083XLCooling.png (38992 bytes)
+- jxV083XLWasteLaundry.png (44196 bytes)
+- jxV083XLSupplies.png (34707 bytes)
+- jxV083XLOtherFurniture.png (42220 bytes)

@@ -1,0 +1,512 @@
+Key	English	Japanese	Korean	SimplifiedChinese	TraditionalChinese
+JXGS_cntAmmoPileLarge	Ammo Pile, Large	弾薬の山(大)	탄환 더미 (대형)	弹药堆-大	大型彈藥堆
+JXGS_cntAmmoPileMedium	Ammo Pile, Medium	弾薬の山(中)	탄환 더미 (중형)	弹药堆-中	中型彈藥堆
+JXGS_cntAmmoPileSmall	Ammo Pile, Small	弾薬の山(小)	탄환 더미 (소형)	弹药堆-小	小型彈藥堆
+JXGS_cntArmoireDrawerFullBlack	Black Armoire Drawer	衣装タンス引き出し（黒）	검은색 장식장 서랍	黑色衣柜抽屉	黑色雕飾衣櫃抽屜
+JXGS_cntArmoireDrawerFullBlue	Blue Armoire Drawer	衣装タンス引き出し（青）	파란색 장식장 서랍	蓝色衣柜抽屉	藍色雕飾衣櫃抽屜
+JXGS_cntArmoireDrawerFullBrown	Brown Armoire Drawer	衣装タンス引き出し（茶）	갈색 장식장 서랍	棕色衣柜抽屉	棕色雕飾衣櫃抽屜
+JXGS_cntArmoireDrawerFullGreen	Green Armoire Drawer	衣装タンス引き出し（緑）	초록색 장식장 서랍	绿色衣柜抽屉	綠色雕飾衣櫃抽屜
+JXGS_cntArmoireDrawerFullGrey	Grey Armoire Drawer	衣装タンス引き出し（灰）	회색 장식장 서랍	灰色衣柜抽屉	灰色雕飾衣櫃抽屜
+JXGS_cntArmoireDrawerFullPink	Pink Armoire Drawer	衣装タンス引き出し（ピンク）	분홍색 장식장 서랍	粉色衣柜抽屉	粉紅色雕飾衣櫃抽屜
+JXGS_cntArmoireDrawerFullPurple	Purple Armoire Drawer	衣装タンス引き出し（紫）	보라색 장식장 서랍	紫色衣柜抽屉	紫色雕飾衣櫃抽屜
+JXGS_cntArmoireDrawerFullRed	Red Armoire Drawer	衣装タンス引き出し（赤）	빨간색 장식장 서랍	红色衣柜抽屉	紅色雕飾衣櫃抽屜
+JXGS_cntArmoireDrawerFullWhite	White Armoire Drawer	衣装タンス引き出し（白）	흰색 장식장 서랍	白色衣柜抽屉	白色雕飾衣櫃抽屜
+JXGS_cntArmoireDrawerFullYellow	Yellow Armoire Drawer	衣装タンス引き出し（黄）	노란색 장식장 서랍	黄色衣柜抽屉	黃色雕飾衣櫃抽屜
+JXGS_cntATMSecure	ATM	ATM	현금인출기	ATM	自動櫃員機
+JXGS_cntBarrelAcidQuadA	Rusty Barrel	錆びた樽	낡은 통	锈桶	鏽桶
+JXGS_cntBarrelAcidQuadB	Rusty Barrel	錆びた樽	낡은 통	锈桶	鏽桶
+JXGS_cntBarrelAcidSingle00	Rusty Barrel	錆びた樽	낡은 통	锈桶	鏽桶
+JXGS_cntBarrelAcidSingle45	Rusty Barrel	錆びた樽	낡은 통	锈桶	鏽桶
+JXGS_cntBarrelGasOld	Rusty Barrel	錆びた樽	낡은 통	锈桶	鏽桶
+JXGS_cntBarrelGasQuadA	Rusty Barrel	錆びた樽	낡은 통	锈桶	鏽桶
+JXGS_cntBarrelGasQuadB	Rusty Barrel	錆びた樽	낡은 통	锈桶	鏽桶
+JXGS_cntBarrelGasSingle00	Rusty Barrel	錆びた樽	낡은 통	锈桶	鏽桶
+JXGS_cntBarrelGasSingle45	Rusty Barrel	錆びた樽	낡은 통	锈桶	鏽桶
+JXGS_cntBarrelGenericQuadA	Rusty Barrel	錆びた樽	낡은 통	锈桶	鏽桶
+JXGS_cntBarrelGenericQuadB	Rusty Barrel	錆びた樽	낡은 통	锈桶	鏽桶
+JXGS_cntBarrelGenericSingle00	Rusty Barrel	錆びた樽	낡은 통	锈桶	鏽桶
+JXGS_cntBarrelGenericSingle45	Rusty Barrel	錆びた樽	낡은 통	锈桶	鏽桶
+JXGS_cntBarrelMetalMaster	Barrel Metal Master	Barrel Metal Master	Barrel Metal Master	Barrel Metal Master	Barrel Metal Master
+JXGS_cntBarrelOilQuadA	Rusty Barrel	錆びた樽	낡은 통	锈桶	鏽桶
+JXGS_cntBarrelOilQuadB	Rusty Barrel	錆びた樽	낡은 통	锈桶	鏽桶
+JXGS_cntBarrelOilSingle00	Rusty Barrel	錆びた樽	낡은 통	锈桶	鏽桶
+JXGS_cntBarrelOilSingle45	Rusty Barrel	錆びた樽	낡은 통	锈桶	鏽桶
+JXGS_cntBarrelPolymerMaster	Barrel Polymer Master	Barrel Polymer Master	Barrel Polymer Master	Barrel Polymer Master	Barrel Polymer Master
+JXGS_cntBarrelRadiatedQuadA	Rusty Barrel	錆びた樽	낡은 통	锈桶	鏽桶
+JXGS_cntBarrelRadiatedQuadB	Rusty Barrel	錆びた樽	낡은 통	锈桶	鏽桶
+JXGS_cntBarrelRadiatedSingle00	Rusty Barrel	錆びた樽	낡은 통	锈桶	鏽桶
+JXGS_cntBarrelRadiatedSingle45	Rusty Barrel	錆びた樽	낡은 통	锈桶	鏽桶
+JXGS_cntBarrelWhiteQuadA	Rusty Barrel	錆びた樽	낡은 통	锈桶	鏽桶
+JXGS_cntBarrelWhiteQuadB	Rusty Barrel	錆びた樽	낡은 통	锈桶	鏽桶
+JXGS_cntBarrelWhiteSingle00	Rusty Barrel	錆びた樽	낡은 통	锈桶	鏽桶
+JXGS_cntBarrelWhiteSingle45	Rusty Barrel	錆びた樽	낡은 통	锈桶	鏽桶
+JXGS_cntbasketLaundryFullBlack	Laundry Basket	洗濯かご	빨래 바구니	洗衣篮	洗衣籃
+JXGS_cntbasketLaundryFullBlue	Laundry Basket	洗濯かご	빨래 바구니	洗衣篮	洗衣籃
+JXGS_cntbasketLaundryFullBrown	Laundry Basket	洗濯かご	빨래 바구니	洗衣篮	洗衣籃
+JXGS_cntbasketLaundryFullGreen	Laundry Basket	洗濯かご	빨래 바구니	洗衣篮	洗衣籃
+JXGS_cntbasketLaundryFullGrey	Laundry Basket	洗濯かご	빨래 바구니	洗衣篮	洗衣籃
+JXGS_cntbasketLaundryFullRed	Laundry Basket	洗濯かご	빨래 바구니	洗衣篮	洗衣籃
+JXGS_cntbasketLaundryFullWhite	Laundry Basket	洗濯かご	빨래 바구니	洗衣篮	洗衣籃
+JXGS_cntbasketLaundryFullYellow	Laundry Basket	洗濯かご	빨래 바구니	洗衣篮	洗衣籃
+JXGS_cntBinTrashMetalFullWhite	Metal Trash Bin	金属製ゴミ箱	금속 쓰레기통	金属垃圾桶	金屬垃圾箱
+JXGS_cntBinTrashPlasticFullBlack	Black Plastic Trash Bin	プラスチック製ゴミ箱（黒）	검은색 플라스틱 쓰레기통	黑色塑料垃圾桶	黑色塑料垃圾箱
+JXGS_cntBinTrashPlasticFullBlue	Blue Plastic Trash Bin	プラスチック製ゴミ箱（青）	파란색 플라스틱 쓰레기통	蓝色塑料垃圾桶	藍色塑料垃圾箱
+JXGS_cntBinTrashPlasticFullBrown	Brown Plastic Trash Bin	プラスチック製ゴミ箱（茶）	갈색 플라스틱 쓰레기통	棕色塑料垃圾桶	棕色塑料垃圾箱
+JXGS_cntBinTrashPlasticFullGreen	Green Plastic Trash Bin	プラスチック製ゴミ箱（緑）	초록색 플라스틱 쓰레기통	绿色塑料垃圾桶	綠色塑料垃圾箱
+JXGS_cntBinTrashPlasticFullGrey	Grey Plastic Trash Bin	プラスチック製ゴミ箱（灰）	회색 플라스틱 쓰레기통	灰色塑料垃圾桶	灰色塑料垃圾箱
+JXGS_cntBinTrashPlasticFullPink	Pink Plastic Trash Bin	プラスチック製ゴミ箱（ピンク）	분홍색 플라스틱 쓰레기통	粉色塑料垃圾桶	粉紅色塑料垃圾箱
+JXGS_cntBinTrashPlasticFullPurple	Purple Plastic Trash Bin	プラスチック製ゴミ箱（紫）	보라색 플라스틱 쓰레기통	紫色塑料垃圾桶	紫色塑料垃圾箱
+JXGS_cntBinTrashPlasticFullRed	Red Plastic Trash Bin	プラスチック製ゴミ箱（赤）	빨간색 플라스틱 쓰레기통	红色塑料垃圾桶	紅色塑料垃圾箱
+JXGS_cntBinTrashPlasticFullWhite	White Plastic Trash Bin	プラスチック製ゴミ箱（白）	흰색 플라스틱 쓰레기통	白色塑料垃圾桶	白色塑料垃圾箱
+JXGS_cntBinTrashPlasticFullYellow	Yellow Plastic Trash Bin	プラスチック製ゴミ箱（黄）	노란색 플라스틱 쓰레기통	黄色塑料垃圾桶	黃色塑料垃圾箱
+JXGS_cntbinTrashRollingBlue	Rolling Trash Bin	キャスター付きゴミ箱	원형 쓰레기통	滚轮垃圾桶	滾動垃圾箱
+JXGS_cntbinTrashRollingBrown	Rolling Trash Bin	キャスター付きゴミ箱	원형 쓰레기통	滚轮垃圾桶	滾動垃圾箱
+JXGS_cntbinTrashRollingGreen	Rolling Trash Bin	キャスター付きゴミ箱	원형 쓰레기통	滚轮垃圾桶	滾動垃圾箱
+JXGS_cntbinTrashRollingGrey	Rolling Trash Bin	キャスター付きゴミ箱	원형 쓰레기통	滚轮垃圾桶	滾動垃圾箱
+JXGS_cntbinTrashRollingRed	Rolling Trash Bin	キャスター付きゴミ箱	원형 쓰레기통	滚轮垃圾桶	滾動垃圾箱
+JXGS_cntbinTrashRollingWhite	Rolling Trash Bin	キャスター付きゴミ箱	원형 쓰레기통	滚轮垃圾桶	滾動垃圾箱
+JXGS_cntbinTrashRollingYellow	Rolling Trash Bin	キャスター付きゴミ箱	원형 쓰레기통	滚轮垃圾桶	滾動垃圾箱
+JXGS_cntBirdnest	Bird Nest	鳥の巣	새 둥지	鸟巢	鳥巢
+JXGS_cntBirdnestCorner	Bird Nest	鳥の巣	새 둥지	鸟巢	鳥巢
+JXGS_cntBookcaseCornerFull	Bookcase	ブックケース	책장	书架	書櫃
+JXGS_cntBookcaseFull	Bookcase	ブックケース	책장	书架	書櫃
+JXGS_cntBookPile01	Pile of Books	本の山	책더미	小堆书	書堆
+JXGS_cntBookPile02	Pile of Books	本の山	책더미	小堆书	書堆
+JXGS_cntBookPile03	Pile of Books	本の山	책더미	小堆书	書堆
+JXGS_cntBookPile04	Pile of Books	本の山	책더미	小堆书	書堆
+JXGS_cntBookPile05	Book	本	책	书	書籍
+JXGS_cntBookPile06	Book	本	책	书	書籍
+JXGS_cntBookPile07	Book	本	책	书	書籍
+JXGS_cntBookPile08	Book	本	책	书	書籍
+JXGS_cntBookPile09	Book	本	책	书	書籍
+JXGS_cntBookPile10	Book	本	책	书	書籍
+JXGS_cntBookPile11	Book	本	책	书	書籍
+JXGS_cntBookPile12	Book	本	책	书	書籍
+JXGS_cntBookPile13	Book	本	책	书	書籍
+JXGS_cntBookPile14	Book	本	책	书	書籍
+JXGS_cntBookPile15	Book	本	책	书	書籍
+JXGS_cntBookShelfDoubleBottomFull01	Book Shelf	本棚	책장	书架	書架
+JXGS_cntBookShelfDoubleBottomFull02	Book Shelf	本棚	책장	书架	書架
+JXGS_cntBookShelfDoubleTopFull01	Book Shelf	本棚	책장	书架	書架
+JXGS_cntBookShelfDoubleTopFull02	Book Shelf	本棚	책장	书架	書架
+JXGS_cntBookShelfSingleBottomFull01	Book Shelf	本棚	책장	书架	書架
+JXGS_cntBookShelfSingleBottomFull02	Book Shelf	本棚	책장	书架	書架
+JXGS_cntBookShelfSingleCapBottomFull01	Book Shelf	本棚	책장	书架	書架
+JXGS_cntBookShelfSingleCapBottomFull02	Book Shelf	本棚	책장	书架	書架
+JXGS_cntBookShelfSingleCapTopFull01	Book Shelf	本棚	책장	书架	書架
+JXGS_cntBookShelfSingleCapTopFull02	Book Shelf	本棚	책장	书架	書架
+JXGS_cntBookShelfSingleTopFull01	Book Shelf	本棚	책장	书架	書架
+JXGS_cntBookShelfSingleTopFull02	Book Shelf	本棚	책장	书架	書架
+JXGS_cntBuriedFoodStashChest	Buried Food Stash	埋められた食料	땅에 묻힌 음식 보관함	埋藏的食物储备	食物藏匿處
+JXGS_cntBuriedLootStashChest	Treasure Cache	宝箱	보물 창고	藏宝处	寶藏貯藏箱
+JXGS_cntBuriedWeaponChest	Buried Supplies	埋められた物資	땅에 묻힌 보급품	埋藏的补给	埋藏物品
+JXGS_cntCabinetBottom	Cabinet	キャビネット	캐비닛	橱柜	櫥櫃
+JXGS_cntCabinetOldBottom	Cabinet	キャビネット	캐비닛	橱柜	櫥櫃
+JXGS_cntCampingTentAngularArmyGreen	Tent	テント	텐트	帐篷	帳篷
+JXGS_cntCampingTentAngularBlack	Tent	テント	텐트	帐篷	帳篷
+JXGS_cntCampingTentAngularBlue	Tent	テント	텐트	帐篷	帳篷
+JXGS_cntCampingTentAngularRainCoverArmyGreen	Tent	テント	텐트	帐篷	帳篷
+JXGS_cntCampingTentAngularRainCoverBlack	Tent	テント	텐트	帐篷	帳篷
+JXGS_cntCampingTentAngularRainCoverBlue	Tent	テント	텐트	帐篷	帳篷
+JXGS_cntCampingTentAngularRainCoverRed	Tent	テント	텐트	帐篷	帳篷
+JXGS_cntCampingTentAngularRainCoverWhite	Tent	テント	텐트	帐篷	帳篷
+JXGS_cntCampingTentAngularRed	Tent	テント	텐트	帐篷	帳篷
+JXGS_cntCampingTentAngularWhite	Tent	テント	텐트	帐篷	帳篷
+JXGS_cntCampingTentDomeArmyGreen	Tent	テント	텐트	帐篷	帳篷
+JXGS_cntCampingTentDomeBlack	Tent	テント	텐트	帐篷	帳篷
+JXGS_cntCampingTentDomeBlue	Tent	テント	텐트	帐篷	帳篷
+JXGS_cntCampingTentDomeRainCoverArmyGreen	Tent	テント	텐트	帐篷	帳篷
+JXGS_cntCampingTentDomeRainCoverBlack	Tent	テント	텐트	帐篷	帳篷
+JXGS_cntCampingTentDomeRainCoverBlue	Tent	テント	텐트	帐篷	帳篷
+JXGS_cntCampingTentDomeRainCoverRed	Tent	テント	텐트	帐篷	帳篷
+JXGS_cntCampingTentDomeRainCoverWhite	Tent	テント	텐트	帐篷	帳篷
+JXGS_cntCampingTentDomeRed	Tent	テント	텐트	帐篷	帳篷
+JXGS_cntCampingTentDomeWhite	Tent	テント	텐트	帐篷	帳篷
+JXGS_cntCardboardBox	Cardboard Box	ダンボール箱	판지 상자	纸箱	紙箱
+JXGS_cntCashRegister	Cash Register	レジ	금전 등록기	收银机	收銀機
+JXGS_cntCasketModernClosedAqua	Casket	棺	장식함	棺材	棺材
+JXGS_cntCasketModernClosedAquaOffset	Casket	棺	장식함	棺材	棺材
+JXGS_cntCasketModernClosedBlue	Casket	棺	장식함	棺材	棺材
+JXGS_cntCasketModernClosedBlueOffset	Casket	棺	장식함	棺材	棺材
+JXGS_cntCasketModernClosedBrown	Casket	棺	장식함	棺材	棺材
+JXGS_cntCasketModernClosedBrownOffset	Casket	棺	장식함	棺材	棺材
+JXGS_cntCasketModernClosedGreen	Casket	棺	장식함	棺材	棺材
+JXGS_cntCasketModernClosedGreenOffset	Casket	棺	장식함	棺材	棺材
+JXGS_cntCasketModernClosedGrey	Casket	棺	장식함	棺材	棺材
+JXGS_cntCasketModernClosedGreyOffset	Casket	棺	장식함	棺材	棺材
+JXGS_cntCasketModernClosedPurple	Casket	棺	장식함	棺材	棺材
+JXGS_cntCasketModernClosedPurpleOffset	Casket	棺	장식함	棺材	棺材
+JXGS_cntCasketModernClosedRed	Casket	棺	장식함	棺材	棺材
+JXGS_cntCasketModernClosedRedOffset	Casket	棺	장식함	棺材	棺材
+JXGS_cntCasketModernClosedTan	Casket	棺	장식함	棺材	棺材
+JXGS_cntCasketModernClosedTanOffset	Casket	棺	장식함	棺材	棺材
+JXGS_cntCasketModernClosedWhite	Casket	棺	장식함	棺材	棺材
+JXGS_cntCasketModernClosedWhiteOffset	Casket	棺	장식함	棺材	棺材
+JXGS_cntCasketModernClosedYellow	Casket	棺	장식함	棺材	棺材
+JXGS_cntCasketModernClosedYellowOffset	Casket	棺	장식함	棺材	棺材
+JXGS_cntChemPileLarge	Large Chemistry Set	化学実験用品一式（大）	대형 화학 세트	大化学套装	化學套組（大）
+JXGS_cntChemPileMedium	Medium Chemistry Set	化学実験用品一式（中）	중형 화학 세트	中化学套装	化學套組（中）
+JXGS_cntChemPileSmall	Small Chemistry Set	化学実験用品一式（小）	소형 화학 세트	小化学套装	化學套組（小）
+JXGS_cntClothesPileFloor01	Clothes Pile	洋服の山	옷더미	衣服堆	衣服堆
+JXGS_cntClothesRackRectanglePants	Clothes Rack	洋服ラック	의상걸이대	衣架	吊衣架
+JXGS_cntClothesRackRectanglePantsMilitary	Military Clothes Rack	軍服ラック	군복 걸이대	军用衣架	軍用吊衣架
+JXGS_cntClothesRackRectangleShirts	Clothes Rack	洋服ラック	의상걸이대	衣架	吊衣架
+JXGS_cntClothesRackRectangleShirtsMilitary	Military Clothes Rack	軍服ラック	군복 걸이대	军用衣架	軍用吊衣架
+JXGS_cntClothesRackRoundPants	Clothes Rack	洋服ラック	의상걸이대	衣架	吊衣架
+JXGS_cntClothesRackRoundPantsMilitary	Military Clothes Rack	軍服ラック	군복 걸이대	军用衣架	軍用吊衣架
+JXGS_cntClothesRackRoundShirts	Clothes Rack	洋服ラック	의상걸이대	衣架	吊衣架
+JXGS_cntClothesRackRoundShirtsMilitary	Military Clothes Rack	軍服ラック	군복 걸이대	军用衣架	軍用吊衣架
+JXGS_cntClothesRackWallLongSleeve	Clothes Rack	洋服ラック	의상 선반	衣架	吊衣架
+JXGS_cntClothesRackWallLongSleeveMilitary	Military Clothes Rack	軍服ラック	군복 걸이대	军用衣架	軍用吊衣架
+JXGS_cntClothesRackWallPants	Clothes Rack	洋服ラック	의상 선반	衣架	吊衣架
+JXGS_cntClothesRackWallPantsMilitary	Military Clothes Rack	軍服ラック	군복 걸이대	军用衣架	軍用吊衣架
+JXGS_cntClothesRackWallSweater	Clothes Rack	洋服ラック	의상 선반	衣架	吊衣架
+JXGS_cntClothesRackWallSweaterMilitary	Military Clothes Rack	軍服ラック	군복 걸이대	军用衣架	軍用吊衣架
+JXGS_cntClothesRackWallTShirts	Clothes Rack	洋服ラック	의상 선반	衣架	吊衣架
+JXGS_cntClothesRackWallTShirtsMilitary	Military Clothes Rack	軍服ラック	군복 걸이대	军用衣架	軍用吊衣架
+JXGS_cntClothesShelfHalfJeans01	Clothes Shelf	洋服棚	의상 선반	衣服货架	置衣架
+JXGS_cntClothesShelfHalfJeans02	Clothes Shelf	洋服棚	의상 선반	衣服货架	置衣架
+JXGS_cntClothesShelfHalfShirts01	Clothes Shelf	洋服棚	의상 선반	衣服货架	置衣架
+JXGS_cntClothesShelfHalfShirts02	Clothes Shelf	洋服棚	의상 선반	衣服货架	置衣架
+JXGS_cntClothesShelfHalfSweaters01	Clothes Shelf	洋服棚	의상 선반	衣服货架	置衣架
+JXGS_cntClothesShelfStackJeans01	Clothes Shelf	洋服棚	의상 선반	衣服货架	置衣架
+JXGS_cntClothesShelfStackJeans02	Clothes Shelf	洋服棚	의상 선반	衣服货架	置衣架
+JXGS_cntClothesShelfStackShirts01	Clothes Shelf	洋服棚	의상 선반	衣服货架	置衣架
+JXGS_cntClothesShelfStackShirts02	Clothes Shelf	洋服棚	의상 선반	衣服货架	置衣架
+JXGS_cntCoffinWildWestClosed	Wild West Coffin Closed	西部風の棺（閉）	서부시대 관(닫힘)	狂野西部合上的棺材	狂野西部棺材關閉
+JXGS_cntCoffinWildWestCracked	Wild West Coffin Cracked	ひび割れている西部風の棺	서부시대 관(깨짐)	狂野西部裂开的棺材	狂野西部棺材破裂
+JXGS_cntCoffinWildWestLeaning	Wild West Coffin Leaning	寄りかかっている西部風の棺	서부시대 관(기울어짐)	狂野西部倾斜的棺材	狂野西部棺材傾斜
+JXGS_cntCoffinWildWestStack	Wild West Coffin Stack	積み重ねられている西部風の棺	서부시대 관(더미)	狂野西部棺材堆	狂野西部棺材堆放
+JXGS_cntCommercialCoolerFull	Commercial Cooler	業務用クーラー	상업용 냉장고	商用便携冰箱	商用冰櫃
+JXGS_cntCoolerClosed	Cooler	クーラー	냉장고	便携冰箱	冷藏箱
+JXGS_cntCoolerClosedGreen	Cooler	クーラー	냉장고	便携冰箱	冷凍櫃
+JXGS_cntCoolerClosedRed	Cooler	クーラー	냉장고	便携冰箱	冷凍櫃
+JXGS_cntCoolerClosedYellow	Cooler	クーラー	냉장고	便携冰箱	冷藏箱
+JXGS_cntCounterHollowCabinet	Cabinet	キャビネット	캐비닛	橱柜	櫥櫃
+JXGS_cntCounterHollowCabinetOld	Cabinet	キャビネット	캐비닛	橱柜	櫥櫃
+JXGS_cntCounterHollowCabinetTaupe	Cabinet	キャビネット	캐비닛	橱柜	櫥櫃
+JXGS_cntCupboardCabinetFullOldTopClosed	Cupboard	カップボード	찬장	碗柜	碗櫥
+JXGS_cntCupboardCabinetFullRedTopClosed	Cupboard	カップボード	찬장	碗柜	碗櫥
+JXGS_cntCupboardCabinetOldTopClosed	Cupboard	カップボード	찬장	碗柜	碗櫥
+JXGS_cntCupboardCabinetRedTopClosed	Cupboard	カップボード	찬장	碗柜	碗櫥
+JXGS_cntCupboardCornerCNROld	Cupboard	カップボード	찬장	碗柜	碗櫥
+JXGS_cntCupboardCornerCNRRed	Cupboard	カップボード	찬장	碗柜	碗櫥
+JXGS_cntDeskMetalFullArmyGreen	Metal Desk	金属机	금속 책상	金属书桌	金屬桌
+JXGS_cntDeskMetalFullBlack	Metal Desk	金属机	금속 책상	金属书桌	金屬桌
+JXGS_cntDeskMetalFullBlue	Metal Desk	金属机	금속 책상	金属书桌	金屬桌
+JXGS_cntDeskMetalFullBrown	Metal Desk	金属机	금속 책상	金属书桌	金屬桌
+JXGS_cntDeskMetalFullGreen	Metal Desk	金属机	금속 책상	金属书桌	金屬桌
+JXGS_cntDeskMetalFullGrey	Metal Desk	金属机	금속 책상	金属书桌	金屬桌
+JXGS_cntDeskMetalFullPink	Metal Desk	金属机	금속 책상	金属书桌	金屬桌
+JXGS_cntDeskMetalFullPurple	Metal Desk	金属机	금속 책상	金属书桌	金屬桌
+JXGS_cntDeskMetalFullRed	Metal Desk	金属机	금속 책상	金属书桌	金屬桌
+JXGS_cntDeskMetalFullWhite	Metal Desk	金属机	금속 책상	金属书桌	金屬桌
+JXGS_cntDeskMetalFullYellow	Metal Desk	金属机	금속 책상	金属书桌	金屬桌
+JXGS_cntDeskSafe	Desk Safe	小型金庫	책상용 금고	台式保险箱	書桌保險箱
+JXGS_cntDeskWoodFull	Wood Desk	木の机	목재 책상	木书桌	木桌
+JXGS_cntDishwasherFullBlack	Dishwasher	食洗機	식기 세척기	洗碗机	洗碗機
+JXGS_cntDishwasherFullGreen	Dishwasher	食洗機	식기 세척기	洗碗机	洗碗機
+JXGS_cntDishwasherFullWhite	Dishwasher	食洗機	식기 세척기	洗碗机	洗碗機
+JXGS_cntDishwasherFullYellow	Dishwasher	食洗機	식기 세척기	洗碗机	洗碗機
+JXGS_cntDomedTrashCanCornerFull	Domed Trash Can	ドームゴミ箱	쓰레기통(돔형)	圆顶废料箱	圓頂垃圾桶
+JXGS_cntDomedTrashCanFull	Domed Trash Can	ドームゴミ箱	쓰레기통 (돔형)	圆顶废料箱	圓頂垃圾桶
+JXGS_cntDryerClosed	Dryer	乾燥機	건조기	烘干机	烘乾機
+JXGS_cntDuffle01	Duffle Bag	ダッフルバッグ	더플 백	行李袋	行李袋
+JXGS_cntDumpster	Dumpster	大型ごみ箱	대형 쓰레기통	垃圾车	大垃圾箱
+JXGS_cntDumpsterBlue	Dumpster	大型ごみ箱	대형 쓰레기통	垃圾车	大垃圾箱
+JXGS_cntDumpsterBrown	Dumpster	大型ごみ箱	대형 쓰레기통	垃圾车	大垃圾箱
+JXGS_cntDumpsterFlies	Dumpster	大型ごみ箱	대형 쓰레기통	垃圾车	大垃圾箱
+JXGS_cntDumpsterFliesBlue	Dumpster	大型ごみ箱	대형 쓰레기통	垃圾车	大垃圾箱
+JXGS_cntDumpsterFliesBrown	Dumpster	大型ごみ箱	대형 쓰레기통	垃圾车	大垃圾箱
+JXGS_cntDumpsterFliesGrey	Dumpster	大型ごみ箱	대형 쓰레기통	垃圾车	大垃圾箱
+JXGS_cntDumpsterGrey	Dumpster	大型ごみ箱	대형 쓰레기통	垃圾车	大垃圾箱
+JXGS_cntFancyGarbageCan	Fancy Garbage Can	ゴミ箱	화려한 쓰레기통	高档垃圾箱	花哨的垃圾桶
+JXGS_cntFileCabinetShortClosed	File Cabinet	ファイルキャビネット	파일 캐비닛	文件柜	文件櫃
+JXGS_cntFileCabinetShortClosedBlack	File Cabinet	ファイルキャビネット	파일 캐비닛	文件柜	文件櫃
+JXGS_cntFileCabinetShortClosedBlue	File Cabinet	ファイルキャビネット	파일 캐비닛	文件柜	文件櫃
+JXGS_cntFileCabinetShortClosedBrown	File Cabinet	ファイルキャビネット	파일 캐비닛	文件柜	文件櫃
+JXGS_cntFileCabinetShortClosedGreen	File Cabinet	ファイルキャビネット	파일 캐비닛	文件柜	文件櫃
+JXGS_cntFileCabinetShortClosedGrey	File Cabinet	ファイルキャビネット	파일 캐비닛	文件柜	文件櫃
+JXGS_cntFileCabinetTallClosed	File Cabinet	ファイルキャビネット	파일 캐비닛	文件柜	文件櫃
+JXGS_cntFileCabinetTallClosedBlack	File Cabinet	ファイルキャビネット	파일 캐비닛	文件柜	文件櫃
+JXGS_cntFileCabinetTallClosedBlue	File Cabinet	ファイルキャビネット	파일 캐비닛	文件柜	文件櫃
+JXGS_cntFileCabinetTallClosedBrown	File Cabinet	ファイルキャビネット	파일 캐비닛	文件柜	文件櫃
+JXGS_cntFileCabinetTallClosedGreen	File Cabinet	ファイルキャビネット	파일 캐비닛	文件柜	文件櫃
+JXGS_cntFileCabinetTallClosedGrey	File Cabinet	ファイルキャビネット	파일 캐비닛	文件柜	文件櫃
+JXGS_cntFoodPileLarge	Food Pile, Large	食料の山(大)	음식 더미 (대형)	食物堆-大	大型食物堆
+JXGS_cntFoodPileMedium	Food Pile, Medium	食料の山(中)	음식 더미 (중형)	食物堆-中	中型食物堆
+JXGS_cntFoodPileSmall	Food Pile, Small	食料の山(小)	음식 더미 (소형)	食物堆-小	小型食物堆
+JXGS_cntFoodPileSmallCorner	Food Pile, Small	食料の山（小）	음식 더미(소형)	食物堆，小	小型食物堆
+JXGS_cntFootlockerClosedArmyGreen	Military Footlocker	軍用フットロッカー	군용 트렁크	军用床脚箱	軍用行李箱
+JXGS_cntFootlockerClosedBlack	Footlocker	フットロッカー	트렁크	床脚箱	行李箱
+JXGS_cntFootlockerClosedBlue	Footlocker	フットロッカー	트렁크	床脚箱	行李箱
+JXGS_cntFootlockerClosedBrown	Footlocker	フットロッカー	트렁크	床脚箱	行李箱
+JXGS_cntFootlockerClosedGrey	Footlocker	フットロッカー	트렁크	床脚箱	行李箱
+JXGS_cntFootlockerClosedPink	Footlocker	フットロッカー	트렁크	床脚箱	行李箱
+JXGS_cntFootlockerClosedRed	Footlocker	フットロッカー	트렁크	床脚箱	行李箱
+JXGS_cntFootlockerClosedSuperCorn	Super Corn Stash	スーパーコーンチェスト	슈퍼 옥수수 보관함	超级玉米库存	超級玉米存貨
+JXGS_cntFootlockerClosedWhite	Footlocker	フットロッカー	트렁크	床脚箱	行李箱
+JXGS_cntFootlockerClosedYellow	Footlocker	フットロッカー	트렁크	床脚箱	行李箱
+JXGS_cntFreezerBeveragesStandaloneFullClosed	Cooler	クーラー	냉장고	便携冰箱	冷凍櫃
+JXGS_cntFreezerGroceriesMiddleFullClosed	Freezer	冷凍庫	냉장고	冷柜	冷凍櫃
+JXGS_cntFreezerGroceriesMiddleFullClosed2	Freezer	冷凍庫	냉장고	冷柜	冷凍櫃
+JXGS_cntGarageStorage	Garage Storage	ガレージボックス	창고	车库储物箱	車庫儲物架
+JXGS_cntGunRackLargeGuns01	Gun Rack	ガンラック	총기 진열대	枪架	槍械架
+JXGS_cntGunRackLargeGuns02	Gun Rack	ガンラック	총기 진열대	枪架	槍械架
+JXGS_cntGunRackSmallArmor	Equipment Rack	装備ラック	장비 진열대	设备架	設備架
+JXGS_cntGunRackSmallMagazines	Equipment Rack	装備ラック	장비 진열대	设备架	設備架
+JXGS_cntGunSafe	Gun Safe	ガンロッカー	총기류 보관함	枪支保险柜	槍械保險櫃
+JXGS_cntGunSafeArmyGreen	Gun Safe	ガンロッカー	총기류 보관함	枪支保险柜	槍械保險櫃
+JXGS_cntGunSafeBlue	Gun Safe	ガンロッカー	총기류 보관함	枪支保险柜	槍械保險櫃
+JXGS_cntGunSafeBrown	Gun Safe	ガンロッカー	총기류 보관함	枪支保险柜	槍械保險櫃
+JXGS_cntGunSafeGreen	Gun Safe	ガンロッカー	총기류 보관함	枪支保险柜	槍械保險櫃
+JXGS_cntGunSafeGrey	Gun Safe	ガンロッカー	총기류 보관함	枪支保险柜	槍械保險櫃
+JXGS_cntGunSafePink	Gun Safe	ガンロッカー	총기류 보관함	枪支保险柜	槍械保險櫃
+JXGS_cntGunSafePurple	Gun Safe	ガンロッカー	총기류 보관함	枪支保险柜	槍械保險櫃
+JXGS_cntGunSafeRed	Gun Safe	ガンロッカー	총기류 보관함	枪支保险柜	槍械保險櫃
+JXGS_cntGunSafeWhite	Gun Safe	ガンロッカー	총기류 보관함	枪支保险柜	槍械保險櫃
+JXGS_cntGunSafeYellow	Gun Safe	ガンロッカー	총기류 보관함	枪支保险柜	槍械保險櫃
+JXGS_cntHardenedChestSecure	Hardened Chest	硬化チェスト	튼튼한 상자	坚硬的箱子	硬化箱子
+JXGS_cntHardenedChestSecureT5	Hardened Chest	硬化チェスト	튼튼한 상자	坚硬的箱子	硬化箱子
+JXGS_cntIntroBuriedFoodChest	Buried Food Stash	埋められた食料	땅에 묻힌 음식 보관함	埋藏的食物储备	食物藏匿處
+JXGS_cntLiquorPileLarge	Liquor Pile, Large	酒類の山(大)	술 더미, 대형	烈酒堆，大	大型酒堆
+JXGS_cntLiquorPileMedium	Liquor Pile, Medium	酒類の山(中)	술 더미, 중형	烈酒堆，中	中型酒堆
+JXGS_cntLiquorPileSmall	Liquor Pile, Small	酒類の山(小)	술 더미, 소형	烈酒堆，小	小型酒堆
+JXGS_cntLockersShortClosed	Lockers	ロッカー	보관소	储物柜	儲物櫃
+JXGS_cntLockersShortClosedBlue	Lockers	ロッカー	보관소	储物柜	儲物櫃
+JXGS_cntLockersShortClosedGrey	Lockers	ロッカー	보관소	储物柜	儲物櫃
+JXGS_cntLockersShortClosedRed	Lockers	ロッカー	보관소	储物柜	儲物櫃
+JXGS_cntLockersShortClosedWhite	Lockers	ロッカー	보관소	储物柜	儲物櫃
+JXGS_cntLockersShortClosedYellow	Lockers	ロッカー	보관소	储物柜	儲物櫃
+JXGS_cntLockersTallClosedBlue	Lockers	ロッカー	보관소	储物柜	儲物櫃
+JXGS_cntLockersTallClosedGrey	Lockers	ロッカー	보관소	储物柜	儲物櫃
+JXGS_cntLockersTallClosedRed	Lockers	ロッカー	보관소	储物柜	儲物櫃
+JXGS_cntLockersTallClosedWhite	Lockers	ロッカー	보관소	储物柜	儲物櫃
+JXGS_cntLockersTallClosedYellow	Lockers	ロッカー	보관소	储物柜	儲物櫃
+JXGS_cntLockersTallDoubleClosed	Lockers	ロッカー	보관소	储物柜	儲物櫃
+JXGS_cntLockersTallDoubleClosedBlue	Lockers	ロッカー	보관소	储物柜	儲物櫃
+JXGS_cntLockersTallDoubleClosedGrey	Lockers	ロッカー	보관소	储物柜	儲物櫃
+JXGS_cntLockersTallDoubleClosedRed	Lockers	ロッカー	보관소	储物柜	儲物櫃
+JXGS_cntLockersTallDoubleClosedWhite	Lockers	ロッカー	보관소	储物柜	儲物櫃
+JXGS_cntLockersTallDoubleClosedYellow	Lockers	ロッカー	보관소	储物柜	儲物櫃
+JXGS_cntLockersTallMixClosed	Lockers	ロッカー	보관소	储物柜	儲物櫃
+JXGS_cntLockersTallMixClosedBlue	Lockers	ロッカー	보관소	储物柜	儲物櫃
+JXGS_cntLockersTallMixClosedGrey	Lockers	ロッカー	보관소	储物柜	儲物櫃
+JXGS_cntLockersTallMixClosedRed	Lockers	ロッカー	보관소	储物柜	儲物櫃
+JXGS_cntLockersTallMixClosedWhite	Lockers	ロッカー	보관소	储物柜	儲物櫃
+JXGS_cntLockersTallMixClosedYellow	Lockers	ロッカー	보관소	储物柜	儲物櫃
+JXGS_cntLockersTallMixLinkClosed	Lockers	ロッカー	보관소	储物柜	儲物櫃
+JXGS_cntLockersTallMixLinkClosedBlue	Lockers	ロッカー	보관소	储物柜	儲物櫃
+JXGS_cntLockersTallMixLinkClosedGrey	Lockers	ロッカー	보관소	储物柜	儲物櫃
+JXGS_cntLockersTallMixLinkClosedRed	Lockers	ロッカー	보관소	储物柜	儲物櫃
+JXGS_cntLockersTallMixLinkClosedWhite	Lockers	ロッカー	보관소	储物柜	儲物櫃
+JXGS_cntLockersTallMixLinkClosedYellow	Lockers	ロッカー	보관소	储物柜	儲物櫃
+JXGS_cntLootChestHero	Reinforced Chest	補強チェスト	강화형 상자	加固箱子	加強箱
+JXGS_cntLootCrateBookstore	Bookstore Box	本屋ボックス	서점 상자	书店箱	書店盒子
+JXGS_cntLuggageBigClosed	Luggage	キャリーケース	수하물	行李	行李箱
+JXGS_cntLuggageMediumClosed	Luggage	キャリーケース	수하물	行李	行李箱
+JXGS_cntLuggagePileAClosed	Luggage	キャリーケースの山	수하물	行李	行李箱
+JXGS_cntLuggagePileBClosed	Luggage	キャリーケースの山	수하물	行李	行李箱
+JXGS_cntMailBox01Black	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMailBox01Blue	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMailBox01Brown	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMailBox01Green	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMailBox01Grey	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMailBox01Pink	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMailBox01Purple	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMailBox01Red	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMailBox01White	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMailBox01Yellow	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMailBox02Black	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMailBox02Blue	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMailBox02Brown	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMailBox02Green	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMailBox02Grey	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMailBox02Pink	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMailBox02Purple	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMailBox02Red	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMailBox02White	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMailBox02Yellow	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMailBox03Black	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMailBox03Blue	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMailBox03Brown	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMailBox03Green	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMailBox03Grey	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMailBox03Pink	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMailBox03Purple	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMailBox03Red	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMailBox03White	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMailBox03Yellow	Mailbox	郵便受け	우편함	邮箱	郵箱
+JXGS_cntMedicineCabinetClosed	Medicine Cabinet, Closed	医薬品キャビネット（閉）	약품 캐비닛 (닫힘)	药柜-关闭	藥櫃，關上的
+JXGS_cntMedicLootPileA	Medical Supplies	医薬品	의료 보급품	医药补给	醫療用品
+JXGS_cntMedicLootPileACorner	Medical Supplies	医療用物資	의료 보급품	医药补给	醫療用品
+JXGS_cntMedicLootPileB	Medical Supplies	医薬品	의료 보급품	医药补给	醫療用品
+JXGS_cntMilitaryGoodsA	Military Goods	軍用品	군용 물건	军用货物	軍用物品
+JXGS_cntMilitaryGoodsB	Military Goods	軍用品	군용 물건	军用货物	軍用物品
+JXGS_cntMilitaryGoodsC	Military Goods	軍用品	군용 물건	军用货物	軍用物品
+JXGS_cntMilitaryGoodsD	Military Goods	軍用品	군용 물건	军用货物	軍用物品
+JXGS_cntMilitaryMetalShelvesFull	Military Shelves	軍用棚	군용 선반	军用架子	軍用架
+JXGS_cntMiniBeverageCoolerUnderCounter	Mini Beverage Cooler	小型飲料クーラー（カウンター下）	작은 음료수 냉장고	迷你饮料冷柜	小飲料冰櫃
+JXGS_cntModularClosetClosed	Garment Bag	衣類袋	양복 커버	服装袋	西裝套
+JXGS_cntModularClosetClosedBlue	Garment Bag	衣類袋	양복 커버	服装袋	西裝套
+JXGS_cntModularClosetClosedBrown	Garment Bag	衣類袋	양복 커버	服装袋	西裝套
+JXGS_cntModularClosetClosedGreen	Garment Bag	衣類袋	양복 커버	服装袋	西裝套
+JXGS_cntMunitionsBoxArmy	Army Munitions Box	弾薬ボックス（軍隊）	군수품 상자	军用弹药盒	軍用彈藥盒
+JXGS_cntMunitionsBoxBlue	Blue Munitions Box	弾薬ボックス（青）	파란색 군수품 상자	蓝色弹药盒	藍色彈藥盒
+JXGS_cntMunitionsBoxGreen	Green Munitions Box	弾薬ボックス（緑）	초록색 군수품 상자	绿色弹药盒	綠色彈藥盒
+JXGS_cntMunitionsBoxRed	Red Munitions Box	弾薬ボックス（赤）	빨간색 군수품 상자	红色弹药盒	紅色彈藥盒
+JXGS_cntNewsDispenseFreeGreen	Free Newspaper Dispenser	無料の新聞紙置き	무료 신문 자판기	免费报纸拿取处	免費報紙分發機
+JXGS_cntNewspaperDispenserStandBlue	Newspaper Dispenser	新聞紙販売機	신문 자판기	报纸拿取处	報紙分發機
+JXGS_cntNewspaperDispenserStandYellow	Newspaper Dispenser	新聞紙販売機	신문 자판기	报纸拿取处	報紙分發機
+JXGS_cntNightstandClosed	Nightstand	ナイトスタンド	침실용 탁자	床头柜	床頭櫃
+JXGS_cntNightstandWallClosed	Nightstand	ナイトスタンド	침실용 탁자	床头柜	床頭櫃
+JXGS_cntOldWestChestClosed	Old West Chest	オールドウエストチェスト	낡은 서쪽 상자	老西部箱子	老舊木箱子
+JXGS_cntPillCaseClosed	Medical Cabinet	医療用キャビネット	의료용 캐비닛	医疗柜	藥櫃
+JXGS_cntPostMailbox	Mail Drop Box	宅配郵便ポスト	우편함	信箱	郵件投遞箱
+JXGS_cntPurse01	Purse	パース	지갑	钱包	錢包
+JXGS_cntRollingToolBoxClosedBlue	Rolling Toolbox	キャスター付きツールボックス	원형 공구상자	滚轮工具箱	滾動工具箱
+JXGS_cntRollingToolBoxClosedGreen	Rolling Toolbox	キャスター付きツールボックス	원형 공구상자	滚轮工具箱	滾動工具箱
+JXGS_cntRollingToolBoxClosedGrey	Rolling Toolbox	キャスター付きツールボックス	원형 공구상자	滚轮工具箱	滾動工具箱
+JXGS_cntRollingToolBoxClosedRed	Rolling Toolbox	キャスター付きツールボックス	원형 공구상자	滚轮工具箱	滾動工具箱
+JXGS_cntRollingToolBoxClosedWhite	Rolling Toolbox	キャスター付きツールボックス	원형 공구상자	滚轮工具箱	滾動工具箱
+JXGS_cntRollingToolBoxClosedYellow	Rolling Toolbox	キャスター付きツールボックス	원형 공구상자	滚轮工具箱	滾動工具箱
+JXGS_cntshelfSupplyOfficeFullBlue	Office Shelf	オフィス棚	사무실 선반	办公架	辦公架
+JXGS_cntshelfSupplyOfficeFullBrown	Office Shelf	オフィス棚	사무실 선반	办公架	辦公架
+JXGS_cntshelfSupplyOfficeFullGreen	Office Shelf	オフィス棚	사무실 선반	办公架	辦公架
+JXGS_cntshelfSupplyOfficeFullGrey	Office Shelf	オフィス棚	사무실 선반	办公架	辦公架
+JXGS_cntshelfSupplyOfficeFullPink	Office Shelf	オフィス棚	사무실 선반	办公架	辦公架
+JXGS_cntshelfSupplyOfficeFullPurple	Office Shelf	オフィス棚	사무실 선반	办公架	辦公架
+JXGS_cntshelfSupplyOfficeFullRed	Office Shelf	オフィス棚	사무실 선반	办公架	辦公架
+JXGS_cntshelfSupplyOfficeFullWhite	Office Shelf	オフィス棚	사무실 선반	办公架	辦公架
+JXGS_cntshelfSupplyOfficeFullYellow	Office Shelf	オフィス棚	사무실 선반	办公架	辦公架
+JXGS_cntShelvesFreeStandingFullA	Wood Shelves	木製棚	목재 선반	木头架子	木架
+JXGS_cntShelvesMetalFullA	Metal Shelves	金属棚	금속 선반	金属架子	金屬架
+JXGS_cntShelvesWoodFullA	Wood Shelves	木製棚	목재 선반	木头架子	木架
+JXGS_cntShoesPileBusinessShoes	Shoes	靴	신발	鞋子	鞋子
+JXGS_cntShoesPileCommercial01	Shoes	靴	신발	鞋子	鞋子
+JXGS_cntShoesPileCommercial02	Shoes	靴	신발	鞋子	鞋子
+JXGS_cntShoesPileLeatherBoots	Shoes	靴	신발	鞋子	鞋子
+JXGS_cntShoesPileSneakers	Shoes	靴	신발	鞋子	鞋子
+JXGS_cntShoppingBasketBlue	Shopping Basket Blue	買い物かご（青）	쇼핑 바구니 파란색	购物篮 蓝色	藍色購物籃
+JXGS_cntShoppingBasketGreen	Shopping Basket Green	買い物かご（緑）	쇼핑 바구니 초록색	购物篮 绿色	綠色購物籃
+JXGS_cntShoppingBasketRed	Shopping Basket Red	買い物かご（赤）	쇼핑 바구니 빨간색	购物篮 红色	紅色購物籃
+JXGS_cntShoppingBasketTeal	Shopping Basket Teal	買い物かご（ティール）	쇼핑 바구니 청록색	购物篮 蓝绿色	深藍綠色購物籃
+JXGS_cntShoppingBasketWhite	Shopping Basket White	買い物かご（白）	쇼핑 바구니 흰색	购物篮 白色	白色購物籃
+JXGS_cntShoppingBasketYellow	Shopping Basket Yellow	買い物かご（黄色）	쇼핑 바구니 노란색	购物篮 黄色	黃色購物籃
+JXGS_cntShoppingCartBlue	Blue Shopping Cart	ショッピングカート（青）	파란색 쇼핑 카트	蓝色购物车	藍色購物車
+JXGS_cntShoppingCartGreen	Green Shopping Cart	ショッピングカート（緑）	녹색 쇼핑 카트	绿色购物车	綠色購物車
+JXGS_cntShoppingCartGrey	Grey Shopping Cart	ショッピングカート（灰）	회색 쇼핑 카트	灰色购物车	灰色購物車
+JXGS_cntShoppingCartRed	Red Shopping Cart	ショッピングカート（赤）	빨간색 쇼핑 카트	红色购物车	紅色購物車
+JXGS_cntShoppingCartWhite	White Shopping Cart	ショッピングカート（白）	흰색 쇼핑 카트	白色购物车	白色購物車
+JXGS_cntShoppingCartYellow	Yellow Shopping Cart	ショッピングカート（黄）	노란색 쇼핑 카트	黄色购物车	黃色購物車
+JXGS_cntSportsBag01	Rotting Sports Bag	腐りかけのスポーツバッグ	헤진 스포츠 가방	腐烂的运动包	腐爛的運動包
+JXGS_cntSportsBag01Blue	Rotting Sports Bag	腐りかけのスポーツバッグ	썩은 스포츠 가방	腐烂的运动包	腐爛的運動包
+JXGS_cntSportsBag01Green	Rotting Sports Bag	腐りかけのスポーツバッグ	썩은 스포츠 가방	腐烂的运动包	腐爛的運動包
+JXGS_cntSportsBag01Pink	Rotting Sports Bag	腐りかけのスポーツバッグ	썩은 스포츠 가방	腐烂的运动包	腐爛的運動包
+JXGS_cntSportsBag01Purple	Rotting Sports Bag	腐りかけのスポーツバッグ	썩은 스포츠 가방	腐烂的运动包	腐爛的運動包
+JXGS_cntSportsBag01Red	Rotting Sports Bag	腐りかけのスポーツバッグ	썩은 스포츠 가방	腐烂的运动包	腐爛的運動包
+JXGS_cntSportsBag01Yellow	Rotting Sports Bag	腐りかけのスポーツバッグ	썩은 스포츠 가방	腐烂的运动包	腐爛的運動包
+JXGS_cntSportsBag02	Weathered Sports Bag	色褪せたスポーツバッグ	오래된 스포츠 가방	风化的运动包	褪色的運動包
+JXGS_cntSportsBag02Blue	Weathered Sports Bag	色褪せたスポーツバッグ	오래된 스포츠 가방	风化的运动包	褪色的運動包
+JXGS_cntSportsBag02Brown	Weathered Sports Bag	色褪せたスポーツバッグ	오래된 스포츠 가방	风化的运动包	褪色的運動包
+JXGS_cntSportsBag02Green	Weathered Sports Bag	色褪せたスポーツバッグ	오래된 스포츠 가방	风化的运动包	褪色的運動包
+JXGS_cntSportsBag02Pink	Weathered Sports Bag	色褪せたスポーツバッグ	오래된 스포츠 가방	风化的运动包	褪色的運動包
+JXGS_cntSportsBag02Purple	Weathered Sports Bag	色褪せたスポーツバッグ	오래된 스포츠 가방	风化的运动包	褪色的運動包
+JXGS_cntSportsBag02Red	Weathered Sports Bag	色褪せたスポーツバッグ	오래된 스포츠 가방	风化的运动包	褪色的運動包
+JXGS_cntSportsBag02Yellow	Weathered Sports Bag	色褪せたスポーツバッグ	오래된 스포츠 가방	风化的运动包	褪色的運動包
+JXGS_cntSteelWallCabinetSecure	Steel Wall Cabinet	キャビネット（鉄鋼・壁）	강철 벽 캐비닛	钢制壁橱	鋼製壁櫃
+JXGS_cntStoreProduceBasketApples1	Produce Basket	農作物のバスケット	생산물 바구니	农产品篮	農產品籃
+JXGS_cntStoreProduceBasketApples2	Produce Basket	農作物のバスケット	생산물 바구니	农产品篮	農產品籃
+JXGS_cntStoreProduceBasketGourds1	Produce Basket	農作物のバスケット	생산물 바구니	农产品篮	農產品籃
+JXGS_cntStoreProduceBasketGourds2	Produce Basket	農作物のバスケット	생산물 바구니	农产品篮	農產品籃
+JXGS_cntStoreProduceBasketLettuce1	Produce Basket	農作物のバスケット	생산물 바구니	农产品篮	農產品籃
+JXGS_cntStoreProduceBasketLettuce2	Produce Basket	農作物のバスケット	생산물 바구니	农产品篮	農產品籃
+JXGS_cntStoreProduceBasketMelons1	Produce Basket	農作物のバスケット	생산물 바구니	农产品篮	農產品籃
+JXGS_cntStoreProduceBasketMelons2	Produce Basket	農作物のバスケット	생산물 바구니	农产品篮	農產品籃
+JXGS_cntStoreShelfDoubleBottomFood01	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfDoubleBottomFood02	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfDoubleBottomHardware01	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfDoubleBottomHardware02	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfDoubleBottomHardware03Rags	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfDoubleBottomPharmaGoods01	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfDoubleBottomPharmaGoods02	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfDoubleBottomShoesFull	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfDoubleBottomTrash01	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfDoubleBottomTrash02	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfDoubleTopFood01	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfDoubleTopHardware01	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfDoubleTopHardware02Rags	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfDoubleTopShoesFull	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfDoubleTopTrash01	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfElectronicsDoubleBottomGoods01	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfElectronicsDoubleBottomGoods01Screensaver1	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfElectronicsDoubleBottomGoods01Screensaver2	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfElectronicsDoubleBottomGoods02	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfElectronicsDoubleBottomGoods02Screensaver1	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfElectronicsDoubleBottomGoods02Screensaver2	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfElectronicsDoubleBottomGoods03	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfElectronicsDoubleBottomGoods04	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfElectronicsSingleBottomElectronicsMonitor	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfElectronicsSingleBottomElectronicsMonitorScreensaver1	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfElectronicsSingleBottomElectronicsMonitorScreensaver2	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfElectronicsSingleBottomGoodsMisc	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfElectronicsSingleBottomHeadphones	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfElectronicsSingleBottomKeyboard	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfElectronicsSingleBottomLaptopClosed	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfElectronicsSingleBottomPC	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfElectronicsSingleBottomSpeaker	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfSingleBottomFood01	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfSingleBottomFood02	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfSingleBottomHardware01	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfSingleBottomHardware02	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfSingleBottomPharmaGoods01	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfSingleBottomPharmaGoods02	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfSingleBottomShoesFull	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfSingleBottomTrash01	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfSingleBottomTrash02	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfSingleTopFood01	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfSingleTopHardware01	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfSingleTopHardware02	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfSingleTopShoesFull	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfSingleTopTrash01	Shelf	棚	선반	货架	貨架
+JXGS_cntStoreShelfSingleTopTrash02	Shelf	棚	선반	货架	貨架
+JXGS_cntToolBoxClosedBlue	Toolbox	ツールボックス	공구상자	工具箱	工具箱
+JXGS_cntToolBoxClosedGreen	Toolbox	ツールボックス	공구상자	工具箱	工具箱
+JXGS_cntToolBoxClosedGrey	Toolbox	ツールボックス	공구상자	工具箱	工具箱
+JXGS_cntToolBoxClosedRed	Toolbox	ツールボックス	공구상자	工具箱	工具箱
+JXGS_cntToolBoxClosedWhite	Toolbox	ツールボックス	공구상자	工具箱	工具箱
+JXGS_cntToolBoxClosedYellow	Toolbox	ツールボックス	공구상자	工具箱	工具箱
+JXGS_cntToolBoxOffsetClosedBlue	Toolbox	ツールボックス	공구상자	工具箱	工具箱
+JXGS_cntToolBoxOffsetClosedGreen	Toolbox	ツールボックス	공구상자	工具箱	工具箱
+JXGS_cntToolBoxOffsetClosedGrey	Toolbox	ツールボックス	공구상자	工具箱	工具箱
+JXGS_cntToolBoxOffsetClosedRed	Toolbox	ツールボックス	공구상자	工具箱	工具箱
+JXGS_cntToolBoxOffsetClosedWhite	Toolbox	ツールボックス	공구상자	工具箱	工具箱
+JXGS_cntToolBoxOffsetClosedYellow	Toolbox	ツールボックス	공구상자	工具箱	工具箱
+JXGS_cntTrashBinCommercialBlack	Trash	ゴミ箱	쓰레기	垃圾桶	垃圾
+JXGS_cntTrashBinCommercialBlue	Trash	ゴミ箱	쓰레기	垃圾桶	垃圾
+JXGS_cntTrashBinCommercialBrown	Trash	ゴミ箱	쓰레기	垃圾桶	垃圾
+JXGS_cntTrashBinCommercialGreen	Trash	ゴミ箱	쓰레기	垃圾桶	垃圾
+JXGS_cntTrashBinCommercialGrey	Trash	ゴミ箱	쓰레기	垃圾桶	垃圾
+JXGS_cntTrashBinCommercialPurple	Trash	ゴミ箱	쓰레기	垃圾桶	垃圾
+JXGS_cntTrashBinCommercialRed	Trash	ゴミ箱	쓰레기	垃圾桶	垃圾
+JXGS_cntTrashBinCommercialWhite	Trash	ゴミ箱	쓰레기	垃圾桶	垃圾
+JXGS_cntTrashBinCommercialYellow	Trash	ゴミ箱	쓰레기	垃圾桶	垃圾
+JXGS_cntTrashPile01	Trash Pile	ゴミの山	쓰레기더미	废料堆	垃圾堆
+JXGS_cntTrashPile02	Pile of Garbage	ゴミの山	잔해더미	小堆垃圾	垃圾堆
+JXGS_cntTrashPile03	Mound of Garbage	ゴミの山	잔해더미 (대형)	大堆垃圾	垃圾堆
+JXGS_cntTrashPile04	Abandoned Rubbish	廃棄物	버려진 쓰레기더미	遗弃的垃圾	丟棄的垃圾
+JXGS_cntTrashPile05	Rotting Trash	腐りかけのゴミ	썩은 쓰레기	腐烂的废料	腐爛的垃圾
+JXGS_cntTrashPile06	Spoiled Trash	荒らされたゴミ	폐기물	糟蹋的废料	變質的垃圾
+JXGS_cntTrashPile07	Garbage Pile	ゴミの山	잔해더미	垃圾堆	垃圾堆
+JXGS_cntTrashPile08	Foul Trash	悪臭ゴミ	악취가 나는 쓰레기	肮脏的废料	腐爛的垃圾
+JXGS_cntTrashPile09	Old Trash	古いゴミ	오래된 쓰레기	旧废料	舊的垃圾
+JXGS_cntTrashPile10	Trash Bag	ゴミ袋	쓰레기봉투	垃圾袋	垃圾袋
+JXGS_cntTrashPile11	Trash Pile	ゴミの山	쓰레기더미	废料堆	垃圾堆
+JXGS_cntWallSafe	Wall Safe	壁金庫	붙박이 금고	墙面保险箱	壁掛保險櫃
+JXGS_cntWasherClosed	Washing Machine	洗濯機	세탁기	洗衣机	洗衣機
+JXGS_cntWasherIndustrialClosed	Industrial Washing Machine	業務用洗濯機	산업용 세탁기	工业洗衣机	工業洗衣機
+JXGS_cntWeaponsBagLarge	Weapons Bag	武器バッグ	무기 가방	武器包	武器包
+JXGS_cntWeaponsBagSmall	Weapons Bag	武器バッグ	무기 가방	武器包	武器包
+JXGS_cntWoodenChestClosed	Wooden Chest	木製チェスト	나무 상자	木箱	木箱子
+JXGS_cntWoodenChestMilitaryClosed	Military Chest	軍用チェスト	군용 상자	军用箱子	軍用箱
+JXGS_cntWoodenChestRottenClosed	Rotten Chest	腐ったチェスト	썩은 상자	腐烂的箱子	腐爛的木箱子

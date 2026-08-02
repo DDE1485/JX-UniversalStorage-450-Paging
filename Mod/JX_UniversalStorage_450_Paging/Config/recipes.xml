@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configs>
+  <remove xpath="/recipes/recipe[@name='cntWoodWritableCrate']" />
+  <remove xpath="/recipes/recipe[@name='cntIronWritableCrate']" />
+  <append xpath="/recipes">
+    <recipe name="cntWoodWritableCrate" count="1" craft_time="30" craft_area="workbench" tags="workbenchCrafting">
+      <ingredient name="resourceWood" count="100" />
+      <ingredient name="resourceNail" count="20" />
+      <ingredient name="resourceForgedIron" count="5" />
+    </recipe>
+
+    <recipe name="cntIronWritableCrate" count="1" craft_time="45" craft_area="workbench" tags="workbenchCrafting">
+      <ingredient name="resourceWood" count="50" />
+      <ingredient name="resourceForgedIron" count="20" />
+      <ingredient name="resourceMechanicalParts" count="5" />
+      <ingredient name="resourceNail" count="20" />
+    </recipe>
+
+    <recipe name="JXSteelStoragePlayer" count="1" craft_time="75" craft_area="workbench" tags="workbenchCrafting">
+      <ingredient name="resourceForgedSteel" count="30" />
+      <ingredient name="resourceMechanicalParts" count="10" />
+      <ingredient name="resourceSpring" count="8" />
+    </recipe>
+
+    <recipe name="JXStainlessFridgePlayer" count="1" craft_time="60" craft_area="workbench" tags="workbenchCrafting">
+      <ingredient name="resourceForgedIron" count="25" />
+      <ingredient name="resourceMechanicalParts" count="10" />
+      <ingredient name="resourceElectricParts" count="12" />
+      <ingredient name="resourceScrapPolymers" count="20" />
+    </recipe>
+
+    <recipe name="JXLargeGlassFreezerPlayer" count="1" craft_time="90" craft_area="workbench" tags="workbenchCrafting">
+      <ingredient name="resourceForgedSteel" count="25" />
+      <ingredient name="resourceMechanicalParts" count="15" />
+      <ingredient name="resourceElectricParts" count="20" />
+      <ingredient name="resourceScrapPolymers" count="30" />
+    </recipe>
+
+    <recipe name="JXSmallDrinkCoolerPlayer" count="1" craft_time="60" craft_area="workbench" tags="workbenchCrafting">
+      <ingredient name="resourceForgedIron" count="20" />
+      <ingredient name="resourceMechanicalParts" count="8" />
+      <ingredient name="resourceElectricParts" count="12" />
+      <ingredient name="resourceScrapPolymers" count="25" />
+    </recipe>
+
+    <recipe name="JXRetroFridgePlayer" count="1" craft_time="60" craft_area="workbench" tags="workbenchCrafting">
+      <ingredient name="resourceForgedIron" count="20" />
+      <ingredient name="resourceMechanicalParts" count="8" />
+      <ingredient name="resourceElectricParts" count="10" />
+      <ingredient name="resourceScrapPolymers" count="20" />
+    </recipe>
+
+    <recipe name="JXIceMachinePlayer" count="1" craft_time="90" craft_area="workbench" tags="workbenchCrafting">
+      <ingredient name="resourceForgedSteel" count="20" />
+      <ingredient name="resourceMechanicalParts" count="12" />
+      <ingredient name="resourceElectricParts" count="18" />
+      <ingredient name="resourceMetalPipe" count="15" />
+    </recipe>
+
+    <recipe name="JXMetalCabinetPlayer" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting">
+      <ingredient name="resourceForgedIron" count="30" />
+      <ingredient name="resourceMechanicalParts" count="8" />
+      <ingredient name="resourceSpring" count="6" />
+    </recipe>
+
+    <recipe name="JXGreenLowCabinetPlayer" count="1" craft_time="50" craft_area="workbench" tags="workbenchCrafting">
+      <ingredient name="resourceForgedIron" count="15" />
+      <ingredient name="resourceWood" count="30" />
+      <ingredient name="resourceNail" count="15" />
+    </recipe>
+
+    <recipe name="JXGlobalStorage_Cabinets" count="1" craft_time="60" craft_area="workbench" tags="workbenchCrafting">
+      <ingredient name="resourceForgedIron" count="20" />
+      <ingredient name="resourceWood" count="40" />
+      <ingredient name="resourceNail" count="20" />
+    </recipe>
+
+    <recipe name="JXGlobalStorage_ShelvesDisplays" count="1" craft_time="60" craft_area="workbench" tags="workbenchCrafting">
+      <ingredient name="resourceForgedIron" count="15" />
+      <ingredient name="resourceWood" count="60" />
+      <ingredient name="resourceNail" count="20" />
+    </recipe>
+
+    <recipe name="JXGlobalStorage_CratesBoxes" count="1" craft_time="60" craft_area="workbench" tags="workbenchCrafting">
+      <ingredient name="resourceWood" count="100" />
+      <ingredient name="resourceNail" count="25" />
+      <ingredient name="resourceForgedIron" count="5" />
+    </recipe>
+
+    <recipe name="JXGlobalStorage_Safes" count="1" craft_time="90" craft_area="workbench" tags="workbenchCrafting">
+      <ingredient name="resourceForgedSteel" count="30" />
+      <ingredient name="resourceMechanicalParts" count="10" />
+      <ingredient name="resourceSpring" count="8" />
+    </recipe>
+
+    <recipe name="JXGlobalStorage_ToolsIndustrial" count="1" craft_time="60" craft_area="workbench" tags="workbenchCrafting">
+      <ingredient name="resourceForgedIron" count="30" />
+      <ingredient name="resourceMechanicalParts" count="10" />
+      <ingredient name="resourceSpring" count="6" />
+    </recipe>
+
+    <recipe name="JXGlobalStorage_ColdStorage" count="1" craft_time="90" craft_area="workbench" tags="workbenchCrafting">
+      <ingredient name="resourceForgedIron" count="25" />
+      <ingredient name="resourceMechanicalParts" count="10" />
+      <ingredient name="resourceElectricParts" count="12" />
+      <ingredient name="resourceScrapPolymers" count="20" />
+    </recipe>
+
+    <recipe name="JXGlobalStorage_TrashLaundry" count="1" craft_time="60" craft_area="workbench" tags="workbenchCrafting">
+      <ingredient name="resourceForgedIron" count="10" />
+      <ingredient name="resourceScrapPolymers" count="25" />
+      <ingredient name="resourceCloth" count="20" />
+    </recipe>
+
+    <recipe name="JXGlobalStorage_BagsPiles" count="1" craft_time="60" craft_area="workbench" tags="workbenchCrafting">
+      <ingredient name="resourceCloth" count="40" />
+      <ingredient name="resourceLeather" count="15" />
+      <ingredient name="resourceScrapPolymers" count="10" />
+    </recipe>
+
+    <recipe name="JXGlobalStorage_FurnitureOther" count="1" craft_time="60" craft_area="workbench" tags="workbenchCrafting">
+      <ingredient name="resourceWood" count="60" />
+      <ingredient name="resourceForgedIron" count="15" />
+      <ingredient name="resourceNail" count="20" />
+    </recipe>
+
+  </append>
+</configs>
